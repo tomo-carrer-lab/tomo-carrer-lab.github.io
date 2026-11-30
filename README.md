@@ -1,0 +1,11 @@
+# TomoLab｜トモの制作ノート
+
+[ポートフォリオを開く](https://tomo-carrer-lab.github.io/)
+
+## 公開中の作品
+
+- [疑問から読む学術論文](https://tomo-carrer-lab.github.io/reading-notes.html)
+- [まかない日和](https://tomo-carrer-lab.github.io/makanai-biyori/) · [みんなの食卓](https://tomo-carrer-lab.github.io/makanai-biyori/#community)
+- [日米のAI求人マップ](https://tomo-carrer-lab.github.io/ai-career-map/)
+- [統計ノート](https://tomo-carrer-lab.github.io/toukei-note/)
+- [OMSCS 科目マップ](https://tomo-carrer-lab.github.io/omscs-curriculum-map/)
