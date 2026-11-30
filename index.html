@@ -1,63 +1,68 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f9fc">
-  <meta name="description" content="TomoのWebポートフォリオ。日米のAI求人マップ、Georgia Tech OMSCSの科目マップ、統計検定2級の学習アプリを公開しています。">
-  <meta property="og:title" content="Tomo’s Lab | Webポートフォリオ">
-  <meta property="og:description" content="AIキャリア、コンピュータサイエンス、統計をテーマにしたWeb作品集。">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ja_JP">
-  <title>Tomo’s Lab | Webポートフォリオ</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f7f2">
+<title>トモの制作ノート | Tomo’s Lab</title>
+<meta name="description" content="Tomo’s Labの制作ノート。日米のAI求人マップ、Georgia Tech OMSCSの科目マップ、統計検定2級の学習アプリを、公開画面と使い方メモ付きで紹介します。">
+<meta property="og:title" content="トモの制作ノート | Tomo’s Lab"><meta property="og:description" content="AI・キャリア、大学院・CS、統計をテーマにしたWeb作品集。"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="style.css?v=notebook1">
+<script defer src="notebook.js"></script>
 </head>
 <body id="top">
-  <a class="skip" href="#works">作品一覧へ移動</a>
-  <header class="wrap mast">
-    <a class="brand" href="#top" aria-label="Tomo’s Lab トップ"><span class="logomark" aria-hidden="true"><i></i><i></i><i></i></span>Tomo’s Lab</a>
-    <nav aria-label="メインナビゲーション"><a class="worknav" href="#works">作品一覧</a><a class="gitnav" href="https://github.com/tomo-carrer-lab"><svg class="giticon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.4 11.4 0 0 0-3.6 22.22c.57.1.78-.24.78-.55v-2.13c-3.18.69-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.7.08-.69.08-.69 1.15.09 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.54-.29-5.21-1.27-5.21-5.65 0-1.24.44-2.26 1.17-3.05-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.17a10.97 10.97 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.57.23 2.73.12 3.02.73.79 1.17 1.81 1.17 3.05 0 4.39-2.68 5.36-5.23 5.64.41.36.77 1.05.77 2.12v3.13c0 .31.2.66.78.55A11.4 11.4 0 0 0 12 .8Z"/></svg>GitHub</a></nav>
+<a class="skip" href="#works">作品一覧へ</a>
+<div class="layout">
+ <aside class="side" aria-label="ポートフォリオのナビゲーション">
+  <a class="profile" href="/" aria-label="Tomo’s Lab ホーム"><span class="avatar" aria-hidden="true"><i class="notebook"><b></b></i></span><span><strong>Tomo’s Lab</strong><small>トモの制作ノート</small></span></a>
+  <nav class="nav" aria-label="目次"><a href="#top"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg>ホーム</a><a href="#works"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>作品一覧</a><a href="https://github.com/tomo-carrer-lab"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm0 14h14M9 3v7l2.5-1.8L14 10V3"/></svg>GitHub</a></nav>
+  <div id="desktop-tools"></div>
+ </aside>
+ <main>
+  <header class="intro">
+   <p class="kicker" lang="en">Tomo’s Lab</p>
+   <h1>トモの制作ノート</h1>
+   <p class="lead">自分が使いたくて作ったWebツールを、ここにまとめています。</p>
+   <p class="blurb">AI企業でどんな仕事ができるのか。大学院でどの授業を取るか。統計検定の勉強をどこから始めるか。そんなときに作った3つのツールを、画面と使い方のメモで紹介します。</p>
   </header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="byline"><span aria-hidden="true"></span> Personal portfolio</p>
-        <h1 id="hero-title" lang="en">Tomo’s <em>Lab<span>.</span></em></h1>
-        <p class="intro">AI企業の仕事を探す。大学院の授業を選ぶ。統計を学ぶ。<br class="wide">自分の「知りたい」から作った、Webツールを集めました。</p>
-        <a class="primary" href="#works"><i class="gridicon" aria-hidden="true"></i>作品を見てみる</a>
-      </div>
-      <div class="hero-art" aria-hidden="true"><div class="graphpaper"></div><div class="orbitline"></div><img src="trefoil.webp" width="1100" height="880" alt="" fetchpriority="high"><i class="cross c1"></i><i class="cross c2"></i></div>
-    </section>
-    <section id="works" class="works" aria-labelledby="works-title">
-      <header class="section-head"><h2 id="works-title">作品一覧</h2><span class="project-count" lang="en">3 projects</span></header>
-      <div class="cards">
-        <article class="card career">
-          <a class="coverlink" href="https://tomo-carrer-lab.github.io/ai-career-map/" aria-label="日米のAI求人マップを開く"><div class="window"><div class="windowbar" aria-hidden="true"><b></b><b></b><b></b></div><img src="orbit.webp" width="818" height="437" alt="企業別の求人件数を、大きさの異なる円で表示するOrbit Careersの画面"></div></a>
-          <div class="cardbody"><span class="category"><i></i>キャリア</span>
-            <h3><a href="https://tomo-carrer-lab.github.io/ai-career-map/">日米のAI求人マップ</a></h3>
-            <p>OpenAI・Anthropic・Googleの求人を企業別のバブルから探索。日米を切り替えて、仕事内容や応募要件を見比べられます。</p>
-            <div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/ai-career-map/" aria-label="日米のAI求人マップのサイトを開く">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/ai-career-map" aria-label="日米のAI求人マップのソースコード">ソースコード</a></div>
-          </div>
-        </article>
-        <article class="card courses">
-          <a class="coverlink" href="https://tomo-carrer-lab.github.io/omscs-curriculum-map/" aria-label="OMSCS 科目マップを開く"><div class="window"><div class="windowbar" aria-hidden="true"><b></b><b></b><b></b></div><img src="omscs.webp" width="860" height="604" alt="AI・機械学習やロボットなど9分野を色分けした科目マップの画面"></div></a>
-          <div class="cardbody"><span class="category"><i></i>大学院・CS</span>
-            <h3><a href="https://tomo-carrer-lab.github.io/omscs-curriculum-map/">OMSCS 科目マップ</a></h3>
-            <p>ジョージア工科大学のオンラインCS修士から78科目を収録。9分野のマップをたどり、授業内容と研究・仕事での活用例を読めます。</p>
-            <div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/omscs-curriculum-map/" aria-label="OMSCS 科目マップのサイトを開く">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/omscs-curriculum-map" aria-label="OMSCS 科目マップのソースコード">ソースコード</a></div>
-          </div>
-        </article>
-        <article class="card statistics">
-          <a class="coverlink" href="https://tomo-carrer-lab.github.io/toukei-note/" aria-label="統計ノートを開く"><div class="window"><div class="windowbar" aria-hidden="true"><b></b><b></b><b></b></div><img src="stats.webp" width="900" height="451" alt="統計検定2級の演習、復習、学習記録をまとめた統計ノートの画面"></div></a>
-          <div class="cardbody"><span class="category"><i></i>統計・資格</span>
-            <h3><a href="https://tomo-carrer-lab.github.io/toukei-note/">統計ノート</a></h3>
-            <p>統計検定2級に向けて、用語や公式を確かめながら問題演習。間違えた問題を復習し、分野ごとの学習状況を振り返れます。</p>
-            <div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/toukei-note/" aria-label="統計ノートのサイトを開く">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/toukei-note" aria-label="統計ノートのソースコード">ソースコード</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap foot"><span>Tomo’s Lab</span><a href="https://github.com/tomo-carrer-lab">@tomo-carrer-lab</a></footer>
-</body></html>
+  <section id="works" aria-labelledby="work-title">
+   <div class="section-heading"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1 6-.7 9 1.5 3-2.2 6-2.5 9-1.5v13c-3-1-6-.7-9 1.5-3-2.2-6-2.5-9-1.5zM12 7v13"/></svg><h2 id="work-title">公開中の作品</h2><span class="rule"></span><span id="count" aria-live="polite" aria-atomic="true">3件</span></div>
+   <div id="mobile-tools">
+    <div class="tools" id="tools" hidden>
+     <label for="search">作品を検索</label>
+     <div class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="作品を検索" placeholder="キーワードで検索" autocomplete="off" aria-controls="projects"></div>
+     <fieldset><legend>カテゴリ</legend><div class="filters"><button type="button" data-filter="all" aria-pressed="true" class="all"><i aria-hidden="true"></i>すべて</button><button type="button" data-filter="career" aria-pressed="false" class="blue"><i aria-hidden="true"></i>AI・キャリア</button><button type="button" data-filter="cs" aria-pressed="false" class="amber"><i aria-hidden="true"></i>大学院・CS</button><button type="button" data-filter="stats" aria-pressed="false" class="green"><i aria-hidden="true"></i>統計・学習</button></div></fieldset>
+    </div>
+   </div>
+   <div class="projects" id="projects"><article class="project blue" data-category="career" data-keywords="転職 就職 給与 年収 業務 募集 シリコンサンプリング 求職 比較 米国 日本 アメリカ OpenAI Anthropic Google グーグル">
+      <a class="cover" href="https://tomo-carrer-lab.github.io/ai-career-map/" aria-label="日米のAI求人マップを開く">
+        <span class="cover-caption" aria-hidden="true">Orbit Careers</span>
+        <span class="screen"><img src="orbit.webp" alt="OpenAI・Anthropic・Googleの求人を円の大きさで比較した画面"></span>
+      </a>
+      <div class="card-content"><span class="topic"><i></i>AI・キャリア</span>
+      <h3><a href="https://tomo-carrer-lab.github.io/ai-career-map/">日米のAI求人マップ</a></h3><p>日本と米国のAI求人を、企業・職種・応募要件から見比べられます。気になる募集はブラウザに保存できます。</p>
+      <details><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h4l11-11-4-4L5 16zM14 7l4 4"/></svg>使い方メモ</summary><p>たとえば、計算社会科学に関わる仕事を探すとき。地域を選び、職種名やスキルで検索すると、肩書きだけでは分かりにくい仕事の中身まで比較できます。</p></details></div>
+      <div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/ai-career-map/" aria-label="日米のAI求人マップのサイトを開く">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/ai-career-map" aria-label="日米のAI求人マップのソースコード"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></svg>ソース</a></div>
+    </article><article class="project amber" data-category="cs" data-keywords="講義 履修 学校 科学 コンピュータサイエンス Georgia Institute of Technology カリキュラム 人工知能 機械学習 大学院 留学 オンライン 修士 ジョージアテック">
+      <a class="cover" href="https://tomo-carrer-lab.github.io/omscs-curriculum-map/" aria-label="OMSCS 科目マップを開く">
+        <span class="cover-caption" aria-hidden="true">Georgia Tech</span>
+        <span class="screen"><img src="omscs.webp" alt="ジョージア工科大学の科目を学習分野ごとに色分けしたマップ"></span>
+      </a>
+      <div class="card-content"><span class="topic"><i></i>大学院・CS</span>
+      <h3><a href="https://tomo-carrer-lab.github.io/omscs-curriculum-map/">OMSCS 科目マップ</a></h3><p>ジョージア工科大学のオンラインCS修士の78科目を、9分野に整理。学ぶ内容と、研究や仕事での使い方をたどれます。</p>
+      <details><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h4l11-11-4-4L5 16zM14 7l4 4"/></svg>使い方メモ</summary><p>関心のある分野の円を開くと、そこに属する授業を一覧できます。AI・機械学習の授業を探したいときや、指定基礎科目だけを確認したいときに使えます。</p></details></div>
+      <div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/omscs-curriculum-map/" aria-label="OMSCS 科目マップのサイトを開く">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/omscs-curriculum-map" aria-label="OMSCS 科目マップのソースコード"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></svg>ソース</a></div>
+    </article><article class="project green" data-category="stats" data-keywords="検定 試験 不偏分散 統計学 資格 学習教材 復習 過去問 確率 分布 準1級 statistics">
+      <a class="cover" href="https://tomo-carrer-lab.github.io/toukei-note/" aria-label="統計ノートを開く">
+        <span class="cover-caption" aria-hidden="true">統計検定2級</span>
+        <span class="screen"><img src="stats.webp" alt="統計検定2級の問題演習と進捗をまとめた学習画面"></span>
+      </a>
+      <div class="card-content"><span class="topic"><i></i>統計・学習</span>
+      <h3><a href="https://tomo-carrer-lab.github.io/toukei-note/">統計ノート</a></h3><p>統計検定2級の用語や公式を調べて、分野別に問題演習。間違えた問題を復習しながら、学習の進み具合を確認できます。</p>
+      <details><summary><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h4l11-11-4-4L5 16zM14 7l4 4"/></svg>使い方メモ</summary><p>不偏分散などの用語を辞典で確認し、そのまま演習に進めます。解いた問題の履歴は使っているブラウザに保存されるので、次回は復習から再開できます。</p></details></div>
+      <div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/toukei-note/" aria-label="統計ノートのサイトを開く">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/toukei-note" aria-label="統計ノートのソースコード"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></svg>ソース</a></div>
+    </article></div>
+   <div id="empty" class="empty" hidden><p>条件に合う作品が見つかりませんでした。</p><button id="reset" type="button">検索条件をクリア</button></div>
+  </section>
+  <footer><span>Tomo’s Lab</span><a href="https://github.com/tomo-carrer-lab">@tomo-carrer-lab</a></footer>
+ </main>
+</div></body></html>
