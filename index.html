@@ -6,8 +6,8 @@
 <title>トモの制作ノート | Tomo’s Lab</title>
 <meta name="description" content="Tomo’s Labの制作ノート。日米のAI求人マップ、Georgia Tech OMSCSの科目マップ、統計検定2級の学習アプリを、公開画面と使い方メモ付きで紹介します。">
 <meta property="og:title" content="トモの制作ノート | Tomo’s Lab"><meta property="og:description" content="AI・キャリア、大学院・CS、統計をテーマにしたWeb作品集。"><meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">
-<link rel="icon" href="favicon.png"><link rel="stylesheet" href="style.css?v=notebook1">
-<script defer src="notebook.js"></script>
+<link rel="icon" href="favicon.png"><link rel="stylesheet" href="style.css?v=notes1">
+<script defer src="notebook.js?v=notes1"></script>
 </head>
 <body id="top">
 <a class="skip" href="#works">作品一覧へ</a>
@@ -21,19 +21,25 @@
   <header class="intro">
    <p class="kicker" lang="en">Tomo’s Lab</p>
    <h1>トモの制作ノート</h1>
-   <p class="lead">自分が使いたくて作ったWebツールを、ここにまとめています。</p>
-   <p class="blurb">AI企業でどんな仕事ができるのか。大学院でどの授業を取るか。統計検定の勉強をどこから始めるか。そんなときに作った3つのツールを、画面と使い方のメモで紹介します。</p>
+   <p class="lead">自分が使いたくて作ったWebツールと、日々の疑問を論文で確かめた学習メモをまとめています。</p>
+   <p class="blurb">AI企業でどんな仕事ができるのか。大学院でどの授業を取るか。統計検定の勉強をどこから始めるか。日々の疑問をきっかけに作ったツールと、論文を読んで考えたことを紹介します。</p>
   </header>
   <section id="works" aria-labelledby="work-title">
-   <div class="section-heading"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1 6-.7 9 1.5 3-2.2 6-2.5 9-1.5v13c-3-1-6-.7-9 1.5-3-2.2-6-2.5-9-1.5zM12 7v13"/></svg><h2 id="work-title">公開中の作品</h2><span class="rule"></span><span id="count" aria-live="polite" aria-atomic="true">3件</span></div>
+   <div class="section-heading"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5c3-1 6-.7 9 1.5 3-2.2 6-2.5 9-1.5v13c-3-1-6-.7-9 1.5-3-2.2-6-2.5-9-1.5zM12 7v13"/></svg><h2 id="work-title">公開中の作品</h2><span class="rule"></span><span id="count" aria-live="polite" aria-atomic="true">5件</span></div>
    <div id="mobile-tools">
     <div class="tools" id="tools" hidden>
      <label for="search">作品を検索</label>
      <div class="search-wrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="作品を検索" placeholder="キーワードで検索" autocomplete="off" aria-controls="projects"></div>
-     <fieldset><legend>カテゴリ</legend><div class="filters"><button type="button" data-filter="all" aria-pressed="true" class="all"><i aria-hidden="true"></i>すべて</button><button type="button" data-filter="career" aria-pressed="false" class="blue"><i aria-hidden="true"></i>AI・キャリア</button><button type="button" data-filter="cs" aria-pressed="false" class="amber"><i aria-hidden="true"></i>大学院・CS</button><button type="button" data-filter="stats" aria-pressed="false" class="green"><i aria-hidden="true"></i>統計・学習</button></div></fieldset>
+     <fieldset><legend>カテゴリ</legend><div class="filters"><button type="button" data-filter="all" aria-pressed="true" class="all"><i aria-hidden="true"></i>すべて</button><button type="button" data-filter="career" aria-pressed="false" class="blue"><i aria-hidden="true"></i>AI・キャリア</button><button type="button" data-filter="cs" aria-pressed="false" class="amber"><i aria-hidden="true"></i>大学院・CS</button><button type="button" data-filter="stats" aria-pressed="false" class="green"><i aria-hidden="true"></i>統計・学習</button><button type="button" data-filter="notes" aria-pressed="false" class="green"><i aria-hidden="true"></i>考えた事メモ</button><button type="button" data-filter="life" aria-pressed="false" class="green"><i aria-hidden="true"></i>暮らし</button><button hidden type="button" data-filter="other" aria-pressed="false" class="green"><i aria-hidden="true"></i>その他の作品</button></div></fieldset>
     </div>
    </div>
-   <div class="projects" id="projects"><article class="project blue" data-category="career" data-keywords="転職 就職 給与 年収 業務 募集 シリコンサンプリング 求職 比較 米国 日本 アメリカ OpenAI Anthropic Google グーグル">
+   <div class="projects" id="projects"><article class="project green" data-category="notes" data-keywords="論文 学術 研究 求人 特許 イノベーション 企業戦略 OpenAI Anthropic 学習メモ">
+      <a class="cover notes-cover" href="reading-notes.html" aria-label="私の考えた事メモを読む"><span class="notes-paper" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="cover-caption">私の考えた事メモ</span></a>
+      <div class="card-content"><span class="topic"><i></i>考えた事メモ</span><h3><a href="reading-notes.html">疑問から読む学術論文</a></h3><p>求人から企業の次の一手は読める？ 特許でイノベーションは測れる？ 問いのきっかけ、論文の結果、答えが出ていない点を記録しています。</p></div>
+      <div class="actions"><a class="visit" href="reading-notes.html">メモを読む</a></div></article>
+    <article class="project amber" data-category="life" data-keywords="まかない日和 献立 コンビニ セブン ファミマ ローソン 栄養 買い物 食事">
+      <a class="cover meal-cover" href="https://tomo-carrer-lab.github.io/makanai-biyori/" aria-label="まかない日和を開く"><span class="cover-caption">まかない日和</span></a>
+      <div class="card-content"><span class="topic"><i></i>暮らし</span><h3><a href="https://tomo-carrer-lab.github.io/makanai-biyori/">まかない日和</a></h3><p>コンビニやスーパーの商品から今日の一食を選ぶ、献立と買い物メモのツールです。</p></div><div class="actions"><a class="visit" href="https://tomo-carrer-lab.github.io/makanai-biyori/">サイトを開く</a><a class="source" href="https://github.com/tomo-carrer-lab/makanai-biyori">ソース</a></div></article><article class="project blue" data-category="career" data-keywords="転職 就職 給与 年収 業務 募集 シリコンサンプリング 求職 比較 米国 日本 アメリカ OpenAI Anthropic Google グーグル">
       <a class="cover" href="https://tomo-carrer-lab.github.io/ai-career-map/" aria-label="日米のAI求人マップを開く">
         <span class="cover-caption" aria-hidden="true">Orbit Careers</span>
         <span class="screen"><img src="orbit.webp" alt="OpenAI・Anthropic・Googleの求人を円の大きさで比較した画面"></span>

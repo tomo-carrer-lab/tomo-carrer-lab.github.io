@@ -1,0 +1,101 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="求人から企業の次の動きは読めるか。特許でイノベーションを測れるか。疑問に対応する実証研究と残る論点をまとめたトモの読書メモ。"><title>私の考えた事メモ | Tomo’s Lab</title><link rel="icon" href="favicon.png"><style>
+:root{color-scheme:light;--paper:#f8f8f4;--ink:#25312a;--forest:#285e44;--line:#d7dfd4}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.88 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}main{width:min(100% - 2.5rem,59rem);margin:auto;padding:2.25rem 0 4rem}header{border-bottom:2px solid var(--forest);padding:1.25rem 0 1.5rem}h1,h2,h3{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;text-wrap:pretty;line-height:1.5}h1{font-size:clamp(2rem,5vw,3.25rem);margin:.5rem 0}h2{font-size:clamp(1.5rem,3.6vw,2.25rem);margin:0 0 1rem}h3{font-size:1.22rem;margin:2rem 0 .6rem}a{color:var(--forest);text-underline-offset:.22em;overflow-wrap:anywhere}a:focus-visible,.scroll-table:focus-visible{outline:3px solid #337954;outline-offset:3px}header p,li p{margin:.55rem 0}nav{background:#e9eee7;padding:1.1rem 1.4rem;margin:1.8rem 0;display:grid;gap:.5rem}nav a{display:block}article{padding:2rem 0;border-top:1px solid var(--line);scroll-margin-top:1rem}li{margin:.6rem 0}ul{padding-left:1.45rem}table{border-collapse:collapse;width:100%;min-width:42rem;text-align:left;line-height:1.7;font-size:.97rem;background:#fff}td,th{border:1px solid var(--line);padding:.7rem .9rem;vertical-align:top}th{background:#eaf0e9}td:first-child{min-width:10rem}.scroll-table{overflow-x:auto}.back{margin-top:1.5rem}footer{border-top:1px solid var(--line);padding-top:1.2rem}
+</style></head><body><main><a href="./">Tomo’s Lab に戻る</a><header><h1>私の考えた事メモ</h1><p>日々の疑問を出発点に、論文で確かめられたことと、まだ答えが出ていないことを残しています。</p></header><nav id="contents" aria-label="問いの一覧"><strong>問いの一覧</strong><a href="#hiring">001　企業の次の動きを知るには、求人を見るのが一番早い？</a><a href="#patents">002　企業のイノベーションを測るなら、特許が一番わかりやすい？</a></nav><article id="hiring"><h2>001　企業の次の動きを知るには、求人を見るのが一番早い？</h2>
+<p>2026-11-30 ｜ AI企業・企業戦略・技術の普及 ｜ <a href="#contents">問いの索引</a></p>
+<h3>疑問が生まれたところ</h3>
+<p>OpenAIやAnthropicの求人を追うサイトを作った。転職先を探す以外にも、企業が出す求人を見ていれば、世の中の変化をかなり早く知れるのではないかと思った。「一番いいまでいかなくてもよくて、その企業が出す求人を見る事の学術的意義、根拠などを知りたい」と考えたのが出発点。</p>
+<p>問いを二つに分けた。一つは、すでに報道を読んでいる人にも求人から新しく分かることがあるか。もう一つは、求人票に書かれた仕事内容から、将来の技術や事業の方向まで読めるか。</p>
+<h3>裏付けとして読んだ論文</h3>
+<div class="scroll-table" tabindex="0" role="region" aria-label="指標または研究の比較表"><table>
+<thead>
+<tr class="header">
+<th>研究</th>
+<th>対象と比べ方</th>
+<th>結果と、自分の問いへの答え</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gutiérrez, Lourie, Nekrasov &amp; Shevlin（2020、査読誌 <em>Management Science</em>）</td>
+<td>米国上場企業2,255社、約283万社日の観測。公式採用ページの求人数の変化を、1年先の業績や掲載当日・翌取引日の市場反応と照合した。</td>
+<td>求人数の増加は翌年の売上・利益の伸びと関連した。欠員補充より増員の可能性が高い企業で関連が強かった。決算等の発表日を除外し、報道量と論調を考慮しても市場反応が残った。求人には、同時期のニュースに上乗せされる情報がある。<a href="https://doi.org/10.1287/mnsc.2019.3450">論文</a>・<a href="https://escholarship.org/uc/item/24w173zx">公開全文</a></td>
+</tr>
+<tr class="even">
+<td>Du, Wang, Zhang &amp; Zheng（2025年改訂、ワーキングペーパー）</td>
+<td>2010～2021年の米国上場企業の研究開発求人を分析。既存の研究開発投資と年次報告書の記述を考慮し、後の研究開発人材の採用や特許と照合した。</td>
+<td>求人が将来のイノベーション成果について追加の予測情報を持ち、募集要項のスキルは後に生まれた特許の技術分野と対応した。「何人募集しているか」に加え、「何ができる人が必要か」を読む根拠になる。<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4707171">著者稿</a></td>
+</tr>
+<tr class="odd">
+<td>Kalyani, Bloom, Carvalho, Hassan, Lerner &amp; Tahoun（2025、査読誌 <em>Quarterly Journal of Economics</em>）</td>
+<td>米国の特許・求人票・決算説明会のテキストから新技術を特定し、それに関係する仕事の地域と必要スキルを追跡した。</td>
+<td>初期の採用は限られた地域と高スキル職に集中し、技術の成熟に伴って地域と職種の裾野が広がった。同じ仕事を募集する企業・地域が増えるかを見ると、一社の関心から社会への普及に問いを広げられる。<a href="https://doi.org/10.1093/qje/qjaf002">論文</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>求人票を読むと、実際に何が分かる？</h3>
+<ul>
+<li><strong>OpenAIのロボティクス。</strong> 2025年1月10日のTechCrunchは、担当者の投稿と新しい求人票を基に、OpenAIが汎用ロボット向けのセンサーや計算用部品の開発を想定していると報じた。募集文自体が取材源になった例で、求人と記事の時間差を測った例ではない。<a href="https://techcrunch.com/2025/01/10/new-openai-job-listings-reveal-its-robotics-plans/">当時の記事</a></li>
+<li><strong>Anthropicの経済研究。</strong> Regional Research Economist の職務には、政府・大学などと協力してAIの経済的影響を測り、Economic Indexを地域別に拡張することが明記されている。すでに公表済みの研究テーマでも、募集文を読むと、次の仕事の相手と対象地域、研究方法が具体的に見える。<a href="https://job-boards.greenhouse.io/anthropic/jobs/5460521008">公式求人</a>・<a href="https://www.anthropic.com/research/the-anthropic-economic-index">Indexの発表</a></li>
+<li><strong>2社を同じ物差しで見る。</strong> Epoch AIは両社の公式求人を日次収集し、初回観測日、再掲載、本文の変更を保存して7日遅れで公開する。2026年11月22日の公開求人数は、広告がOpenAI 41件・Anthropic 0件、ロボティクスが17件・0件。同機関の分類による当日の掲載件数で、採用人数や非公開の活動を含まない。<a href="https://epoch.ai/data/frontier-lab-hiring">データ</a>・<a href="https://epoch.ai/data/frontier-lab-hiring-documentation/methodology">収集方法</a></li>
+</ul>
+<h3>読んで納得したこと</h3>
+<p>次の注力先を知りたいなら、公式求人を最初に見る理由がある。関心が具体的な仕事になり、どんな能力をどこで外部に求めているかが読めるからだ。速報性についても、欧州中央銀行はオンライン求人が公式労働統計より先に利用でき、労働需要の変化を早く捉える材料になると整理している。<a href="https://www.ecb.europa.eu/press/economic-bulletin/articles/2021/html/ecb.ebart202008_02~bc749d90e7.en.html">ECBの分析</a></p>
+<h3>論文でまだ足りないところ</h3>
+<p>「追加情報がある」と「その情報源が最速」は別の問い。上の研究からは、OpenAIやAnthropicの個別製品について、求人が公式発表や最初の報道より何日早いか、求人から立てた予測が何割当たるかは分からない。欠員補充や再掲があり、募集を経ずに既存チームが進める開発も外からは見えにくい。</p>
+<p>自分のサイトで確かめるなら、求人を初めて見た日に「どの組織が何をすると思ったか」と根拠の一文を残し、後日、最初の報道日・公式発表日と照合する。事前に観測期間を決め、期間内に実現しなかった予測や、対応する求人がなかった発表も数えれば、先行日数と的中率の両方を検討できる。</p>
+<p><strong>ここから生まれた次の疑問</strong>　研究が「後の特許」を答え合わせに使っているのは、特許がイノベーションを一番分かりやすく測れるからだろうか。<a href="#patents">次のメモ</a></p>
+<p class="back"><a href="#contents">問いの一覧に戻る</a></p></article><article id="patents"><h2>002　企業のイノベーションを測るなら、特許が一番わかりやすい？</h2>
+<p>2026-11-30 ｜ 技術経営・知的財産・測定 ｜ <a href="#contents">問いの索引</a>・<a href="#hiring">この問いのきっかけ</a></p>
+<h3>最初の疑問</h3>
+<p>「やっぱり企業のイノベーションを測る定量指標で最もわかりやすいのは特許なのかな？」。求人研究で、企業が後にどんな特許を生み出したかを答え合わせに使っていた。そこで、特許が何の成果を表すのかを調べた。</p>
+<h3>何を数えたいかで答えが変わる</h3>
+<div class="scroll-table" tabindex="0" role="region" aria-label="指標または研究の比較表"><table>
+<thead>
+<tr class="header">
+<th>知りたいこと</th>
+<th>見る数字</th>
+<th>その数字の読み方</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>どの分野の人材をこれから確保したいか</td>
+<td>分野別の新規求人件数・全求人に占める比率</td>
+<td>採用意向を観察する。再掲、欠員補充、複数人を募集する1件の影響を受ける。<a href="https://epoch.ai/data/frontier-lab-hiring-documentation/methodology">求人の収集方法</a></td>
+</tr>
+<tr class="even">
+<td>どの技術の権利化を図ったか</td>
+<td>公開された出願の特許ファミリー数を、最初の優先年・技術分野別に集計</td>
+<td>同じ発明を複数国に出願しても重複しにくい。「出願した」「公開された」「審査を経て登録された」は別の出来事。公開済み出願を数えると、最近の年ほど未公開分が多くなる。<a href="https://doi.org/10.1787/9789264056442-en">OECD特許統計マニュアル</a>・<a href="https://www.jpo.go.jp/system/basic/patent/index.html">特許庁</a></td>
+</tr>
+<tr class="odd">
+<td>後の技術との結びつきが大きかったか</td>
+<td>同じ技術分野・年の特許と比べた前方被引用数</td>
+<td>後続特許の文献に何回引用されたか。たとえば公開後5年間など同じ窓で比べる。引用は蓄積に時間がかかり、製品の販売額を直接表さない。<a href="https://doi.org/10.1787/5k4522wkw1r8-en">OECDの特許品質指標</a></td>
+</tr>
+<tr class="even">
+<td>新しい製品・サービスが事業に寄与したか</td>
+<td>対象期間に投入した新製品・大幅改良品の売上 ÷ 同じ企業の総売上</td>
+<td>外部提供した製品がどれだけ売上を生んだか。市場初か自社初か、対象期間をそろえる。無料サービスや発売直後の製品は売上だけでは評価しにくい。<a href="https://www.oecd.org/en/publications/oslo-manual-2018_9789264304604-en/full-report/component-14.html">Oslo Manual 第8章</a></td>
+</tr>
+<tr class="odd">
+<td>業務プロセスに成果があったか</td>
+<td>導入前後の処理時間・原価・不良率など</td>
+<td>自社で実際に使った新手法の効果を測る。ほかの変更や業務量の影響を確認し、可能なら同時期の比較対象も置く。<a href="https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-9.html">Oslo Manual 第3章</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>根拠として読んだもの</h3>
+<ul>
+<li><strong>Griliches（1990、<em>Journal of Economic Literature</em>）</strong> は、特許を経済指標として使った研究を整理した。特許は企業・技術・時期を結びつけて発明活動を観察できる一方、個々の特許の価値は大きく異なる。1件ずつを同じ重さで足した数字から、技術の価値まで読み取るのは難しい。<a href="https://www.nber.org/papers/w3301">論文情報・著者稿</a></li>
+<li><strong>Cohen, Nelson &amp; Walsh（2000、NBERワーキングペーパー）</strong> は、米国製造業の研究開発拠点1,478か所を対象とした調査から、企業が利益を守るため、特許に加えて秘密保持や先行者の優位なども使うことを示した。特許の少なさには、発明そのものの少なさと、出願しない戦略が混在する。対象は米国製造業で、個別AI企業への適用は推論になる。<a href="https://www.nber.org/papers/w7552">著者稿</a></li>
+<li><strong>Hall, Jaffe &amp; Trajtenberg（2005、<em>RAND Journal of Economics</em>）</strong> は、米国企業の市場評価と特許被引用の関連を調べた。多く引用される特許を持つ企業ほど市場評価が高い傾向があり、引用を加味すると単純件数を超える情報が得られた。企業単位の関連から個別特許の売上や金銭価値は算定できない。<a href="https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/Market-Value-and-Patent-Citations/9923989076501921">論文</a></li>
+<li><strong>OECD・Eurostat（2018、国際測定指針）</strong> は、企業にとって従来と大きく異なる製品を市場に投入するか、業務プロセスを実際に使い始めた時点を、イノベーションの定義に含める。商業的成功は定義の要件ではない。売上比率はその後の経済的寄与を見る指標になる。<a href="https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-9.html">定義</a>・<a href="https://www.oecd.org/en/publications/oslo-manual-2018_9789264304604-en/full-report/component-14.html">成果の測定</a></li>
+</ul>
+<h3>読んで納得したこと</h3>
+<p>外から企業の<strong>発明活動</strong>を一つの数字で比べるなら、公開特許ファミリー数は説明しやすい。外から<strong>新しい事業が育ったか</strong>を知るなら、市場投入、利用、売上の方が問いに近い。求人研究が特許を使う利点は、求人のスキルと後続成果を「同じ技術分野か」で照合できる点にある。</p>
+<p>たとえばAIがインタビュー回答を分類する新機能を作った場合、求人は「必要とする専門性」、特許は「出願した手法」、顧客の継続利用率は「その機能が仕事に定着したか」をそれぞれ測る。顧客の課金に含まれない社内利用なら、分類時間や再作業率の方が導入効果を確かめやすい。これは指標の選び方を示す仮想例。</p>
+<h3>論文でまだ足りないところ</h3>
+<p>OpenAI・Anthropicで、求人・特許公開・製品発表のどれが何日早いのかは未検証。日本の特許出願は原則として出願から1年6か月後に公開されるため、過去データで技術の年表を作るときも、「出願した日」と「第三者が知れた日」は分ける必要がある。<a href="https://www.jpo.go.jp/system/basic/patent/index.html">特許庁の説明</a></p>
+<p>次に確かめたいのは、同一の機能・技術テーマについて、公開求人を初めて見た日、特許が公開された日、その機能を顧客が初めて使えた日を並べると何が見えるか。<a href="#hiring">求人についてのメモ</a></p>
+<p class="back"><a href="#contents">問いの一覧に戻る</a></p></article><footer><a href="./">Tomo’s Lab の作品一覧へ</a></footer></main></body></html>
