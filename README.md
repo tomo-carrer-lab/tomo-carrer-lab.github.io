@@ -4,6 +4,7 @@
 
 ## 公開中の作品
 
+- [Gold Atlas｜ゴールド価格分析](https://tomo-carrer-lab.github.io/gold-atlas/) · [ソース](https://github.com/tomo-carrer-lab/gold-atlas)
 - [疑問から読む学術論文](https://tomo-carrer-lab.github.io/reading-notes.html)
 - [まかない日和](https://tomo-carrer-lab.github.io/makanai-biyori/) · [みんなの食卓](https://tomo-carrer-lab.github.io/makanai-biyori/#community)
 - [日米のAI求人マップ](https://tomo-carrer-lab.github.io/ai-career-map/)
