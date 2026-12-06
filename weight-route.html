@@ -2,13 +2,13 @@
 <html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eef2ee"><title>体重航路 | 減量カレンダー</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#192e2b;background:#f0f3ef;font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header{max-width:1020px;margin:auto;padding:20px}header{display:flex;align-items:center;gap:10px;font-weight:800}header i{background:#204b43;color:#caff99;border-radius:10px;width:36px;height:36px;display:grid;place-items:center;font-style:normal;font-size:24px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,4vw,37px)}h2{font-size:22px}button,input{font:inherit}button{cursor:pointer;background:white;color:inherit;border:1px solid #a6b7ae;border-radius:9px;padding:7px 12px}button:focus-visible,input:focus-visible{outline:3px solid #e28635;outline-offset:2px}.hero{padding:clamp(22px,4vw,38px);background:#153f38;color:white;border-radius:22px}.top,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.hero button{color:white;background:transparent;border-color:#759890}.trajectory{display:flex;align-items:center;gap:15px;margin:22px 0 14px}.trajectory b{font-size:clamp(32px,6vw,56px);line-height:1.1}.trajectory small{font-size:15px;margin-left:3px}.trajectory span{display:block;font-size:14px;color:#d1e3db}.trajectory div:last-child{text-align:right}.route{flex:1;height:40px;background:linear-gradient(to top right,transparent 48%,#b3e78e 49%,#b3e78e 51%,transparent 52%);transform:scaleY(-1)}.goal{color:#c7f49e}.hero p{font-size:14px;color:#dae8df}.card{background:white;border:1px solid #d4ded7;border-radius:18px;padding:22px;margin-top:16px}.nav{display:flex;gap:6px}.week,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week{margin:16px 0 5px;text-align:center;color:#54655e;font-size:14px}.grid button{position:relative;min-height:66px;text-align:left;padding:5px 8px;border:1px solid transparent;background:#f5f6f4;border-radius:8px;line-height:1.25}.grid .active{background:#e9f2df}.grid .end{background:#d0eaaa}.grid .selected{border:2px solid #245d4a}.grid b,.grid small{display:block}.grid b{font-size:17px}.grid small{font-size:13px;color:#21684e}.grid .today .date{text-decoration:underline;text-underline-offset:2px}.date{font-size:14px}.legend,.muted{font-size:14px;color:#58675f}.legend{margin-top:12px}.swatch{display:inline-block;width:11px;height:11px;background:#d6e7c5;margin-right:5px}.entry{display:flex;flex-wrap:wrap;align-items:end;gap:14px}.entry>div{margin-right:auto}.entry p{margin:6px 0}input{padding:8px;border:1px solid #a5b6ad;border-radius:7px;width:100%;min-width:0}label{display:block;font-size:14px}.entry label{width:130px}.primary{background:#215846;color:white}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}dialog{border:0;padding:24px;border-radius:16px;width:min(410px,94vw);color:inherit}dialog::backdrop{background:#10272088}.foot{padding:10px 1px}.msg{color:#285a45}button:disabled{cursor:default;opacity:.55}@media(max-width:620px){main{padding:0 9px 18px}header{padding:14px}.card{padding:14px 9px}.week,.grid{gap:2px}.grid button{padding:4px 2px;min-height:62px;text-align:center}.grid b{font-size:15px}.grid small{font-size:12px}.nav button{padding:6px 9px}.entry{padding:16px}.entry>div{width:100%}.trajectory{gap:10px}.hero button{font-size:14px}}
-.projection,.grid small.projection{color:#94520e}.chart{width:100%;height:auto;max-height:280px;display:block;margin:10px 0}.forecast-value{font-size:1.45rem;font-weight:750;color:#94520e}.keys{display:flex;flex-wrap:wrap;gap:12px;color:#344e40;font-size:14px}.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin:14px 0}.rates div{border-left:3px solid #89a28b;padding-left:12px}.rates dt{font-size:14px}.rates dd{font-size:20px;margin:3px 0;font-weight:700}.rates div:last-child{border-color:#b7752e}</style>
+.projection,.grid small.projection{color:#94520e}.chart{width:100%;height:auto;max-height:280px;display:block;margin:10px 0}.forecast-value{font-size:1.45rem;font-weight:750;color:#94520e}.keys{display:flex;flex-wrap:wrap;gap:12px;color:#344e40;font-size:14px}.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px;margin:14px 0}.rates div{border-left:3px solid #89a28b;padding-left:12px}.rates dt{font-size:14px}.rates dd{font-size:20px;margin:3px 0;font-weight:700}.rates div:last-child{border-color:#b7752e}select{font:inherit;color:inherit;background:white;border:1px solid #a5b6ad;border-radius:7px;padding:6px;max-width:100%}.metric{margin:12px 0}.entry select{width:100%;margin-bottom:4px}#fatSummary{font-weight:650}</style>
 <header><i aria-hidden="true">∿</i>体重航路</header><main>
 <section class="hero"><div class="top"><h1>減量カレンダー</h1><button id="edit">目標を編集</button></div><div class="trajectory"><div><span id="fromDate"></span><b id="from"></b><small>kg</small></div><div class="route"></div><div class="goal"><span id="toDate"></span><b id="to"></b><small>kg</small></div></div><p id="summary"></p></section>
-<section class="card"><h2 id="forecastTitle">目標日の予測</h2><p id="forecastValue" class="forecast-value"></p><svg id="chart" class="chart" viewBox="0 0 480 152" role="img" aria-labelledby="forecastTitle chartDesc"></svg><div class="keys"><span>━ 計画</span><span>● 実測</span><span class="projection">┄ 予測</span></div><p class="muted" id="basis"></p></section>
+<section class="card"><h2 id="forecastTitle">目標日の予測</h2><p id="forecastValue" class="forecast-value"></p><p id="fatSummary"></p><label class="metric">グラフ・カレンダーの表示 <select id="metric"><option value="weight">体重（kg）</option><option value="mass">体脂肪量（kg）</option><option value="percent">体脂肪率（%）</option></select></label><svg id="chart" class="chart" viewBox="0 0 480 152" role="img" aria-labelledby="forecastTitle chartDesc"></svg><div class="keys"><span id="planKey">━ 計画</span><span>● 実測</span><span class="projection">┄ 予測</span></div><p class="muted" id="basis"></p></section>
 <section class="card"><h2>1日あたりの変化</h2><dl class="rates"><div><dt>計画の体重変化</dt><dd id="plannedRate"></dd></div><div><dt>記録から見た体重変化</dt><dd id="weightRate"></dd></div><div><dt>推定体脂肪量の変化</dt><dd id="fatRate"></dd></div></dl><p class="muted" id="fatBasis"></p><details><summary>脂肪量の計算と水分の影響</summary><p>体脂肪量（kg）＝ 体重（kg）× 体脂肪率（%）÷ 100。体重と体脂肪率を記録した直近最大7回のうち、最初と最後の脂肪量の差を経過日数で割ります。家庭用体組成計の数値には測定誤差があるため、同じ時間帯・条件で比べてください。</p><p>減量初期は水分やグリコーゲンとともに脂肪も減りえます。水分量が変わると、脂肪が減っていても体重が横ばいに見えることがあります。<a href="https://www.ncbi.nlm.nih.gov/sites/books/NBK278991/">解説（Endotext）</a></p></details></section>
-<section class="card"><div class="row"><h2 id="month"></h2><div class="nav"><button id="prev" aria-label="前の月">‹</button><button id="now">今月</button><button id="next" aria-label="次の月">›</button></div></div><div class="week" aria-hidden="true"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div><div class="grid" id="grid"></div><p class="legend"><i class="swatch"></i>計画体重（kg）　<span style="color:#21684e">●</span> 実測体重（kg）　<span class="projection">≈ 予測体重（kg）</span></p></section>
-<form class="card entry" id="entry"><div><h2 id="selected"></h2><p id="detail"></p></div><label>実測体重（kg）<input id="actual" type="number" step=".1" min=".1" max="999" required inputmode="decimal"></label><label>体脂肪率（%・任意）<input id="bodyFat" type="number" step=".1" min=".1" max="99.9" inputmode="decimal"></label><button class="primary" id="record">記録する</button><button type="button" id="remove">記録を削除</button></form><p role="status" id="msg" class="msg"></p><p class="muted foot">計画体重は開始日と目標日を直線で結んだ目安です。記録はこのブラウザに保存されます。</p>
+<section class="card"><div class="row"><h2 id="month"></h2><div class="nav"><button id="prev" aria-label="前の月">‹</button><button id="now">今月</button><button id="next" aria-label="次の月">›</button></div></div><div class="week" aria-hidden="true"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div><div class="grid" id="grid"></div><p class="legend" id="legend"><i class="swatch"></i>計画体重（kg）　<span style="color:#21684e">●</span> 実測体重（kg）　<span class="projection">≈ 予測体重（kg）</span></p></section>
+<form class="card entry" id="entry"><div><h2 id="selected"></h2><p id="detail"></p></div><label>実測体重（kg）<input id="actual" type="number" step=".1" min=".1" max="999" required inputmode="decimal"></label><label>体脂肪（任意）<select id="fatUnit" aria-label="体脂肪の入力単位"><option value="percent">体脂肪率（%）</option><option value="mass">体脂肪量（kg）</option></select><input aria-label="体脂肪の測定値" id="bodyFat" type="number" step=".1" min=".1" max="99.9" inputmode="decimal"></label><button class="primary" id="record">記録する</button><button type="button" id="remove">記録を削除</button></form><p role="status" id="msg" class="msg"></p><p class="muted foot">計画体重は開始日と目標日を直線で結んだ目安です。記録はこのブラウザに保存されます。</p>
 <dialog id="dialog"><form id="plan"><h2>目標を編集</h2><div class="fields"><label>開始日<input id="start" type="date" required></label><label>目標日<input id="finish" type="date" required></label><label>開始体重（kg）<input id="initial" type="number" step=".1" min=".1" max="999" required></label><label>目標体重（kg）<input id="target" type="number" step=".1" min=".1" max="999" required></label></div><div class="row"><button id="cancel" type="button">キャンセル</button><button class="primary">計画に反映</button></div></form></dialog></main>
 <script>
 'use strict';
@@ -23,8 +23,11 @@ function weight(s){if(s<data.start||s>data.finish)return null;return data.initia
 function save(message){try{localStorage.setItem(key,JSON.stringify(data));el('msg').textContent=message}catch{el('msg').textContent='ブラウザに保存できませんでした。'}render()}
 function currentPace(){
  const records=Object.entries(data.logs).filter(([date,value])=>date>=data.start&&date<=data.finish&&date<=today&&Number.isFinite(value)).sort(([a],[b])=>a.localeCompare(b));
+ return linearPace(records,true);
+}
+function linearPace(records,allowStart=false){
  const recent=records.slice(-7);
- const usesStart=recent.length===1&&recent[0][0]>data.start;
+ const usesStart=allowStart&&recent.length===1&&recent[0][0]>data.start;
  if(usesStart)recent.unshift([data.start,data.initial]);
  if(recent.length<2)return {records,predict:()=>null};
  const [lastDate,lastWeight]=recent.at(-1);
@@ -59,25 +62,67 @@ function drawRates(pace){
  el('fatRate').textContent=dailyRate(difference/elapsed);
  el('fatBasis').textContent=fmt(start)+'〜'+fmt(end)+' の'+elapsed+'日間で、推定体脂肪量が '+(difference>0?'+':'')+difference.toFixed(2)+' kg 変化。';
 }
-function drawChart(pace){
- const finish=pace.predict(data.finish),valid=finish!==null&&finish>0;
+const metricInfo={weight:['体重','kg'],mass:['体脂肪量','kg'],percent:['体脂肪率','%']};
+function recorded(metric,date){
+ const w=data.logs[date],pct=data.fatPercent?.[date];
+ if(metric==='weight')return w;
+ if(!Number.isFinite(w)||!Number.isFinite(pct))return undefined;
+ return metric==='percent'?pct:w*pct/100;
+}
+function projectionModel(){
+ const weightTrend=currentPace();
+ const paired=weightTrend.records.filter(([date])=>recorded('percent',date)!==undefined);
+ const percentTrend=linearPace(paired.map(([date])=>[date,recorded('percent',date)]));
+ function predict(metric,date){
+  const w=weightTrend.predict(date);
+  if(metric==='weight')return w>0?w:null;
+  const pct=percentTrend.predict(date);
+  if(!(pct>0&&pct<100))return null;
+  if(metric==='percent')return pct;
+  return w>0?w*pct/100:null;
+ }
+ return {weightTrend,percentTrend,paired,predict};
+}
+function drawChart(model,metric){
+ const {weightTrend,percentTrend}=model,p=metric==='weight'?weightTrend:percentTrend;
+ const [name,unit]=metricInfo[metric];
+ const endWeight=model.predict('weight',data.finish),endMass=model.predict('mass',data.finish),endPercent=model.predict('percent',data.finish);
  el('forecastTitle').textContent=fmt(data.finish)+' の着地予測';
- el('forecastValue').textContent=valid?finish.toFixed(1)+' kg　／　目標 '+data.target.toFixed(1)+' kg':finish!==null?'このペースでは算出範囲外':'実測を記録すると予測を表示';
- el('basis').textContent=pace.lastDate?(pace.usesStart?'開始体重と実測1日分で仮計算。':'直近の実測'+pace.count+'日分から日ごとの変化を推定。')+' 最新の実測から同じペースが続く場合の目安です。':'開始日と別の日の実測、または異なる2日分の実測が必要です。';
- const values=[data.initial,data.target,...pace.records.map(r=>r[1])];if(valid)values.push(finish);
+ el('forecastValue').textContent=endWeight!==null?'体重 '+endWeight.toFixed(1)+' kg　／　目標 '+data.target.toFixed(1)+' kg':weightTrend.lastDate?'体重の予測は範囲外':'実測を記録すると予測を表示';
+ el('fatSummary').textContent=endMass!==null?'体脂肪 '+endMass.toFixed(1)+' kg（'+endPercent.toFixed(1)+'%）':percentTrend.lastDate?'体脂肪の予測は範囲外':'体脂肪の予測には、体重と体脂肪を記録した日が2日必要です。';
+ el('basis').textContent=metric==='weight'?(p.lastDate?(p.usesStart?'開始体重と実測1日分':'直近の実測'+p.count+'日分')+'のペースで予測しています。':'開始日と別の日の実測、または異なる2日分の実測が必要です。'):'体脂肪率は直近最大7回の記録に直線を当てはめ、最新の測定値から予測。体脂肪量は各日の予測体重 × 予測体脂肪率 ÷ 100 です。';
+ el('planKey').hidden=metric!=='weight';
+ const points=p.records.map(([date])=>[date,recorded(metric,date)]);
+ const first=metric==='mass'?weightTrend.lastDate:p.lastDate;
+ const samples=[];
+ if(first&&p.lastDate){
+  const days=(utc(data.finish)-utc(first))/day;
+  const steps=Math.min(days,200);
+  for(let i=0;i<=steps;i++){
+   const date=iso(new Date(+utc(first)+(steps?Math.round(i*days/steps):0)*day));
+   const v=model.predict(metric,date);
+   if(v!==null)samples.push([date,v]);
+  }
+ }
+ const values=[...points,...samples].map(pair=>pair[1]);
+ if(metric==='weight')values.push(data.initial,data.target);
+ if(!values.length){el('chart').innerHTML='<desc id="chartDesc">体脂肪の記録待ち</desc><text x="240" y="80" text-anchor="middle" fill="#54655e">体脂肪の記録待ち</text>';return}
  const low=Math.floor(Math.min(...values)*2)/2-.5,high=Math.ceil(Math.max(...values)*2)/2+.5;
  const x=date=>48+416*(utc(date)-utc(data.start))/(utc(data.finish)-utc(data.start)),y=v=>120-106*(v-low)/(high-low);
  const line=(x1,y1,x2,y2,color,dash='')=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" stroke-width="2" stroke-dasharray="'+dash+'"/>';
  const label=(px,py,t,a)=>'<text x="'+px+'" y="'+py+'" text-anchor="'+a+'" font-size="13" fill="#52645b">'+t+'</text>';
- let svg='<desc id="chartDesc">横軸は日付、縦軸は体重（kg）。'+el('forecastValue').textContent+'</desc>';
+ let svg='<desc id="chartDesc">横軸は日付、縦軸は'+name+'（'+unit+'）。'+el('forecastValue').textContent+'</desc>';
  for(const v of [low,(low+high)/2,high])svg+=line(48,y(v),464,y(v),'#e3e9e5')+label(41,y(v)+4,v.toFixed(1),'end');
- svg+=label(48,147,fmt(data.start),'start')+label(464,147,fmt(data.finish),'end')+line(48,y(data.initial),464,y(data.target),'#3f7059');
- if(valid)svg+=line(x(pace.lastDate),y(pace.lastWeight),464,y(finish),'#a45a13','6 4');
- for(const [date,v] of pace.records)svg+='<circle cx="'+x(date)+'" cy="'+y(v)+'" r="3.5" fill="#183b39"><title>'+fmt(date)+' 実測 '+v+' kg</title></circle>';
+ svg+=label(48,147,fmt(data.start),'start')+label(464,147,fmt(data.finish),'end');
+ if(metric==='weight')svg+=line(48,y(data.initial),464,y(data.target),'#3f7059');
+ if(samples.length)svg+='<polyline points="'+samples.map(([date,v])=>x(date)+','+y(v)).join(' ')+'" fill="none" stroke="#a45a13" stroke-width="2" stroke-dasharray="6 4"/>';
+ for(const [date,v] of points)svg+='<circle cx="'+x(date)+'" cy="'+y(v)+'" r="3.5" fill="#183b39"><title>'+fmt(date)+' 記録 '+v.toFixed(1)+' '+unit+'</title></circle>';
  el('chart').innerHTML=svg;
 }
 function render(){
- const pace=currentPace();drawChart(pace);drawRates(pace);
+ const model=projectionModel(),metric=el('metric').value,unit=metricInfo[metric][1];
+ drawChart(model,metric);drawRates(model.weightTrend);
+ el('legend').textContent=metricInfo[metric][0]+'（'+unit+'）　'+(metric==='weight'?'■ 計画　':'')+'● 記録　≈ 予測';
  el('from').textContent=data.initial.toFixed(1);el('to').textContent=data.target.toFixed(1);
  el('fromDate').textContent=fmt(data.start)+' 開始';el('toDate').textContent=fmt(data.finish)+' 目標';
  const days=(utc(data.finish)-utc(data.start))/day,diff=data.target-data.initial;
@@ -87,26 +132,37 @@ function render(){
  const grid=el('grid');grid.replaceChildren();
  for(let i=0;i<first.getUTCDay();i++)grid.append(document.createElement('span'));
  for(let n=1;n<=new Date(Date.UTC(year,m+1,0)).getUTCDate();n++){
- const s=iso(new Date(Date.UTC(year,m,n))),w=weight(s),v=data.logs[s],b=document.createElement('button');
- const predicted=pace.predict(s);
- b.className=[w!==null?'active':'',s===data.finish?'end':'',s===today?'today':'',s===selected?'selected':''].join(' ');
- b.setAttribute('aria-pressed',String(s===selected));b.setAttribute('aria-label',s+(w===null?'':' 計画 '+w.toFixed(1)+'kg')+(v===undefined?'':' 実測 '+v+'kg'));
+ const s=iso(new Date(Date.UTC(year,m,n))),w=metric==='weight'?weight(s):null,v=recorded(metric,s),b=document.createElement('button');
+ const predicted=model.predict(metric,s);
+ b.className=[weight(s)!==null?'active':'',s===data.finish?'end':'',s===today?'today':'',s===selected?'selected':''].join(' ');
+ b.setAttribute('aria-pressed',String(s===selected));b.setAttribute('aria-label',s+(w===null?'':' 計画 '+w.toFixed(1)+' '+unit)+(v===undefined?'':' 実測 '+v+' '+unit));
  b.innerHTML='<span class="date">'+n+'</span>'+(w===null?'':'<b>'+w.toFixed(1)+'</b>')+(v===undefined?'':'<small>●'+Number(v).toFixed(1)+'</small>');
- if(predicted>0){b.innerHTML+='<small class="projection">≈'+predicted.toFixed(1)+'</small>';b.setAttribute('aria-label',b.getAttribute('aria-label')+' 予測 '+predicted.toFixed(1)+'kg')}
+ if(predicted>0){b.innerHTML+='<small class="projection">≈'+predicted.toFixed(1)+'</small>';b.setAttribute('aria-label',b.getAttribute('aria-label')+' 予測 '+predicted.toFixed(1)+' '+unit)}
  b.onclick=()=>choose(s);grid.append(b)}
  const w=weight(selected),v=data.logs[selected],delta=v-w;
  el('selected').textContent=fmt(selected)+(selected===today?'（今日）':'')+' の体重';
  el('detail').textContent=(w===null?'計画期間外':'計画 '+w.toFixed(1)+' kg')+(v===undefined?'':'　実測 '+Number(v).toFixed(1)+' kg')+(v!==undefined&&w!==null?'（計画差 '+(delta>0?'+':'')+delta.toFixed(1)+' kg）':'');
- const predicted=pace.predict(selected);if(predicted>0)el('detail').textContent+='　予測 '+predicted.toFixed(1)+' kg';
- el('bodyFat').value=data.fatPercent?.[selected]??'';el('actual').value=v??'';el('record').textContent=v===undefined?'記録する':'更新する';el('remove').hidden=v===undefined;
+ for(const kind of ['weight','mass','percent']){
+  const value=model.predict(kind,selected);
+  if(value!==null)el('detail').textContent+='　予測'+metricInfo[kind][0]+' '+value.toFixed(1)+' '+metricInfo[kind][1];
+ }
+ const measured=recorded('mass',selected);
+ if(measured!==undefined)el('detail').textContent+='　記録体脂肪 '+measured.toFixed(1)+' kg（'+recorded('percent',selected).toFixed(1)+'%）';
+ el('fatUnit').value=data.fatUnit?.[selected]??'percent';setFatLimit();const fatInput=recorded(el('fatUnit').value,selected);el('bodyFat').value=fatInput===undefined?'':fatInput.toFixed(1);el('actual').value=v??'';el('record').textContent=v===undefined?'記録する':'更新する';el('remove').hidden=v===undefined;
  el('bodyFat').disabled=el('actual').disabled=el('record').disabled=selected>today;
  if(selected>today)el('detail').textContent+='　実測は当日から記録できます。';
 }
 function choose(s){selected=s;month=s.slice(0,7);el('msg').textContent='';render()}
 function shift(offset){const d=utc(month+'-01');d.setUTCMonth(d.getUTCMonth()+offset);choose(iso(d))}
 el('prev').onclick=()=>shift(-1);el('next').onclick=()=>shift(1);el('now').onclick=()=>choose(today);
-el('entry').onsubmit=e=>{e.preventDefault();if(selected>today)return;data.logs[selected]=Number(el('actual').value);data.fatPercent??={};if(el('bodyFat').value==='')delete data.fatPercent[selected];else data.fatPercent[selected]=Number(el('bodyFat').value);save('測定値を保存しました。')};
-el('remove').onclick=()=>{delete data.logs[selected];if(data.fatPercent)delete data.fatPercent[selected];save('この日の記録を削除しました。')};
+function setFatLimit(){el('bodyFat').max=el('fatUnit').value==='mass'?'999':'99.9';el('bodyFat').setCustomValidity('')}
+el('metric').onchange=render;
+el('fatUnit').onchange=()=>{const box=el('bodyFat'),w=Number(el('actual').value);if(box.value!==''&&w>0){const value=Number(box.value);box.value=(el('fatUnit').value==='mass'?w*value/100:value/w*100).toFixed(1)}setFatLimit()};
+el('entry').oninput=()=>el('bodyFat').setCustomValidity('');
+el('entry').onsubmit=e=>{e.preventDefault();if(selected>today)return;const w=Number(el('actual').value),fat=Number(el('bodyFat').value);
+ if(el('fatUnit').value==='mass'&&fat>=w){el('bodyFat').setCustomValidity('体重より小さい値を入力してください。');el('bodyFat').reportValidity();return}
+ data.logs[selected]=w;data.fatUnit??={};data.fatUnit[selected]=el('fatUnit').value;data.fatPercent??={};if(el('bodyFat').value==='')delete data.fatPercent[selected];else data.fatPercent[selected]=el('fatUnit').value==='mass'?100*fat/w:fat;save('測定値を保存しました。')};
+el('remove').onclick=()=>{delete data.logs[selected];if(data.fatUnit)delete data.fatUnit[selected];if(data.fatPercent)delete data.fatPercent[selected];save('この日の記録を削除しました。')};
 el('edit').onclick=()=>{for(const id of ['start','finish','initial','target'])el(id).value=data[id];el('finish').setCustomValidity('');el('dialog').showModal()};
 el('cancel').onclick=()=>el('dialog').close();
 el('plan').oninput=()=>el('finish').setCustomValidity('');
