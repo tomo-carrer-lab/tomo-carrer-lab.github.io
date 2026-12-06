@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI研究所をつくった人たち｜TomoLab</title>
+<meta name="description" content="Anthropic創業者7人の証言と経歴。OpenAIからの独立、デミス・ハサビスとGoogle DeepMindの歴史を写真と一次資料でたどる。">
+<style>:root{color-scheme:light;--ink:#152e32;--paper:#faf8f2;--muted:#526663;--accent:#95452d;--line:#cdd3c9}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,'Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif;line-height:1.85}a{color:#23645d;text-underline-offset:.23em}a:focus-visible{outline:3px solid #cf783b;outline-offset:3px}main,header,footer{width:min(100% - 44px,1060px);margin:auto}header{padding:18px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;font-size:.86rem}.hero{padding:clamp(38px,8vw,92px) 0 24px}.hero h1{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-size:clamp(2.1rem,5.8vw,4.4rem);line-height:1.24;letter-spacing:-.045em;margin:0 0 18px}.hero p{max-width:52em;font-size:1.06rem}.gallery{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;margin:25px 0}.gallery a{font-size:clamp(.65rem,1.3vw,.84rem);font-weight:bold;text-decoration:none}.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;display:block;background:#dee3d9;border-radius:3px;margin-bottom:4px}.nav{display:flex;flex-wrap:wrap;gap:8px 18px;padding:15px 0;border-block:1px solid var(--line)}section{padding:40px 0 12px;scroll-margin-top:15px}h2{font-family:'Yu Mincho',serif;font-size:clamp(1.65rem,3vw,2.3rem);line-height:1.45;margin:0 0 18px}h3{line-height:1.5;margin:22px 0 6px}p{margin:8px 0 12px}.essay{max-width:780px}.cite,figcaption,.sub{font-size:.8rem;color:var(--muted)}.cite a{color:var(--muted)}.person{border-top:1px solid var(--line);padding:30px 0;display:grid;grid-template-columns:190px minmax(0,1fr);gap:32px;scroll-margin:10px}.person h3{margin:0;font:600 clamp(1.65rem,3vw,2.3rem)/1.25 Georgia,serif}.person h4{font-size:1.11rem;margin:14px 0 6px}.person figure{margin:0}.person figure img{width:100%;border-radius:3px}.role{color:var(--accent);font-weight:bold;font-size:.86rem}.chrono{border-left:3px solid var(--accent);padding-left:22px}.chrono b{color:var(--accent)}.note{background:#e7efe8;padding:18px 22px;border-radius:4px}.rows{width:100%;border-collapse:collapse;text-align:left;}th,td{padding:12px 9px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e7efe8}td:first-child{font-weight:bold}footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 50px}summary{cursor:pointer;font-weight:bold;padding:10px}figure{margin:0} @media(max-width:680px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}.person{grid-template-columns:1fr;gap:12px}.person figure img{max-width:140px}.person figure{display:flex;align-items:end;gap:12px}.gallery a{font-size:.72rem}main,header,footer{width:calc(100% - 30px)}.rows{font-size:.86rem}td,th{padding:8px 4px}.hero{padding-top:35px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<header>
+<a href="./">← TomoLab</a>
+<time datetime="2026-12-06">2026年12月6日</time>
+</header>
+<main>
+<div class="hero">
+<h1>AI研究所を<br>つくった人たち</h1>
+<p>GPT-3を一緒に作った人たちは、なぜOpenAIを離れたのか。Anthropic創業者7人の足跡と、ゲーム開発からGoogle DeepMindを率いるまでのデミス・ハサビスの歩みを、本人の言葉と研究からたどる。</p>
+</div>
+<div class="gallery" aria-label="人物を選ぶ">
+<a href="#dario">
+<img alt="ダリオ・アモデイ" src="https://assets.claude.com/755f591386038c5c00102aee16ac2f9245ba5d1e.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Dario Amodei</a>
+<a href="#daniela">
+<img alt="ダニエラ・アモデイ" src="https://assets.claude.com/000c86f4aeb7d6ed39676616e25c923b231cc12c.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Daniela Amodei</a>
+<a href="#tom">
+<img alt="トム・ブラウン" src="https://assets.claude.com/4a8a37b94414bf4e13a831adc7ed4908bc33e5f2.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Tom Brown</a>
+<a href="#jared">
+<img alt="ジャレド・カプラン" src="https://assets.claude.com/6f24e967bd015d6ab5764a71585f7d0b09f07e91.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Jared Kaplan</a>
+<a href="#sam">
+<img alt="サム・マキャンドリッシュ" src="https://assets.claude.com/99e69f466595bb64dc2704017695c5d9614ec957.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Sam McCandlish</a>
+<a href="#chris">
+<img alt="クリス・オラー" src="https://assets.claude.com/fcc30d635acba82820bde8e6c8153c360a99bc26.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Chris Olah</a>
+<a href="#jack">
+<img alt="ジャック・クラーク" src="https://assets.claude.com/1e7cd7dfa697a7ad9101fccb8d321dbcb513daac.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max">Jack Clark</a>
+<a href="#demis">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Demis_Hassabis_Royal_Society.jpg" alt="デミス・ハサビス">Demis Hassabis</a>
+</div>
+<nav class="nav" aria-label="目次">
+<a href="#split">独立の理由</a>
+<a href="#anthropic">7人の経歴</a>
+<a href="#demis">ハサビスとGoogle</a>
+<a href="#openai">OpenAIの11人</a>
+<a href="#career">研究への入り口</a>
+</nav>
+<section id="split" class="essay">
+<h2>なぜ、OpenAIを離れたのか</h2>
+<p>2020年12月、OpenAIの研究担当VPダリオ・アモデイ、安全・政策担当VPダニエラ・アモデイと同僚たちが退社した。ダニエラの回想では最初に離れたのは7人で、その後さらに同僚が加わった。2021年1月、7人はAnthropicを共同創業した。</p>
+<p class="cite">
+<a href="https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated">ダニエラ本人のスタンフォード対談</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>
+</p>
+<h3>大きくすれば能力が伸びる。では、公開の判断は誰がするのか</h3>
+<p>ダリオは、OpenAIにいた頃には二つの考えを強めていたと話す。一つは、モデル・データ・計算量を増やせば、能力の向上が続くというスケーリング仮説。もう一つは、伸び方がある程度予測できるなら、強力なシステムができる前から安全性の研究を進める責任があるという考えだ。本人の説明でも、前者への支持はOpenAIで広がっていた。実際、当時のチームはGPT-2の小型版から段階的に公開し、大型版の公開前に外部の研究者と影響を調べている。</p>
+<p class="cite">
+<a href="https://lexfridman.com/?p=6075">ダリオ本人の対談（1時間31分から）</a>　·　<a href="https://openai.com/index/gpt-2-6-month-follow-up/">OpenAIのGPT-2段階公開記録</a>　·　<a href="https://arxiv.org/abs/2001.08361">スケーリング則原著</a>
+</p>
+<p>意見が割れたのは、その先の判断だった。安全性を誰がどんな情報で判断し、公開の延期にはどんな条件を設けるか。本人は後年、規制を支持するために割く労力や、安全対策をどこまで強めるかも、合理的な人同士で答えが割れる例に挙げた。これらはダリオが判断の難しさを説明した例で、2020年の会議で個別の提案が否決されたという記録ではない。</p>
+<p class="cite">
+<a href="https://www.youtube.com/watch?v=1OdoSzfUkec">兄妹のThe Builders対談</a>　·　<a href="https://lexfridman.com/?p=6075">ダリオ本人の対談（1時間31分から）</a>
+</p>
+<h3>Microsoftとの契約で表面化した、約束の実効性</h3>
+<p>2018年のOpenAI憲章には、安全性と価値観を共有する他のプロジェクトが先にAGIの実現に近づいたら、競争をやめて支援するという約束がある。具体的な実施方法は案件ごとに決める文面で、必ず合併するという条文ではない。</p>
+<p class="cite">
+<a href="https://openai.com/charter/">OpenAI憲章</a>
+</p>
+<p>2019年のMicrosoftとの交渉にはダリオも協力した。後に本人のメモなどを取材した『The New Yorker』によると、彼が重視したのは、この約束を将来実行できる余地だった。Microsoftが合併を拒否できる契約条項を発見し、事前に理解していた内容と違うと感じた、と本人は振り返る。アルトマンは同誌に、このやり取りを覚えていないと回答した。公開憲章、ダリオの回想、契約の法的解釈はそれぞれ別の根拠として読む必要がある。</p>
+<p class="cite">
+<a href="https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted">本人のメモ・証言とアルトマンの返答を取材した記事</a>　·　<a href="https://openai.com/charter/">OpenAI憲章</a>
+</p>
+<p>一方、2024年のインタビューでダリオは、Microsoftとの提携への反対や、商業化一般への反対を退社理由とする説を明確に否定した。商用化されたGPT-3を作ったのも自分たちで、自分もその過程に関わったからだ。契約の条件が信頼を揺さぶったという説明とは両立する。</p>
+<p class="cite">
+<a href="https://lexfridman.com/?p=6075">ダリオ本人の対談（1時間31分から）</a>
+</p>
+<h3>第三者にも見える実例を作る、というダリオの選択</h3>
+<p>ダリオは、組織内で上司の方針を変えようと議論し続けるより、信頼する仲間と独立して自分たちの方法を試す方が生産的だと説明した。その会社に研究者や顧客が集まれば、他社が同じやり方を採用する理由も生まれる。本人が「race to the top」と呼ぶ、企業間の競争を通じて安全の水準を上げる考え方である。</p>
+<p>2026年のウォルター・アイザックソンとの対談では、さらに踏み込んだ。安全をめぐる見解の違いは自社にもある。しかし、相手が情報を正直に共有し、誠実に答えを探しているという信頼が崩れると、意見の違いを解消できないと語った。記者によるアルトマン個人への問いに、ダリオ自身は主としてこの判断原理を説明している。</p>
+<p class="cite">
+<a href="https://lexfridman.com/?p=6075">ダリオ本人の対談（1時間31分から）</a>　·　<a href="https://www.youtube.com/watch?v=1OdoSzfUkec">兄妹のThe Builders対談</a>
+</p>
+<h3>ダニエラとクリスは、同じ決断を違う言葉で語る</h3>
+<p>ダニエラがスタンフォードで語ったのは、作った技術が最終的に社会にどう影響するかを7人が気にかけていたことと、望んでいた組織を自分たちで作る方が容易になったという判断だった。兄の個別の交渉経験と、妹が語る組織づくりの動機には、焦点の違いがある。</p>
+<p>クリス・オラーは公式座談会で、OpenAIを離れたくなかったと明かした。非営利で安全研究に集中できることに魅力を感じて入った人にとって、新たな開発企業を増やすのはそれ自体が悩ましい。兄妹を信頼していたが、退社後も安全研究専業の非営利にしようと主張していたという。同じ7人の中にも、まず会社を作るべきかという段階から意見の幅があった。</p>
+<p class="cite">
+<a href="https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated">ダニエラ本人のスタンフォード対談</a>　·　<a href="https://www.youtube.com/watch?v=om2lIWXLLN4&amp;t=2158s">オラーの回想（35分58秒から）</a>　·　<a href="https://www.youtube.com/watch?v=om2lIWXLLN4&amp;t=1842s">7人の公式座談会・創業の章（30分42秒から）</a>
+</p>
+<p class="note">2021年5月、新会社は1億2,400万ドルを調達し、大規模モデルを訓練しながら、その動作を理解し、制御し、失敗に強くする研究を進めると発表した。ここまでは創業当時の記録で確認できる。ブラウン、カプラン、マキャンドリッシュ、クラーク各人がどの契約条項を決定打と考えたかは、引用した資料からは確定できない。</p>
+<p class="cite">
+<a href="https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems">2021年5月の創業期発表</a>　·　<a href="https://www.youtube.com/watch?v=om2lIWXLLN4&amp;t=1842s">7人の公式座談会・創業の章（30分42秒から）</a>
+</p>
+</section>
+<section id="anthropic">
+<h2>Anthropicをつくった7人</h2>
+<p class="essay">2020年のGPT-3論文に、ブラウン、カプラン、クラーク、マキャンドリッシュ、ダリオの5人が並ぶ。同じグループに、理論物理の研究者、インフラを作る技術者、元記者がいた。以下の役職は2026年12月の公式掲載に基づく。</p>
+<p class="cite">
+<a href="https://arxiv.org/abs/2005.14165">GPT-3原著と著者一覧</a>　·　<a href="https://www.anthropic.com/company/leadership">Anthropic公式の人物紹介</a>
+</p>
+<article id="dario" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/755f591386038c5c00102aee16ac2f9245ba5d1e.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="ダリオ・アモデイの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Dario Amodei</h3>
+<p class="role">ダリオ・アモデイ ／ CEO</p>
+<h4>神経回路の測定から、学習規模の予測へ</h4>
+<p>スタンフォードで物理を学び、プリンストン大学の物理学博士課程では、多数の神経細胞が集まったときに回路全体がどう働くかを研究した。電気活動を記録する装置と統計力学の両方を使った。続くスタンフォード医学部のポスドクでは、質量分析を細胞内のタンパク質ネットワークや疾患マーカーの研究に応用している。</p>
+<p>Baiduで音声認識のDeep Speech 2に取り組み、Google Brainで深層学習を研究。OpenAIでは研究担当VPとしてGPT-2、GPT-3の開発を指揮した。人が二つの行動を比較した評価から学ぶ強化学習や、言語モデルの規模と性能の関係を測る論文の共著者でもある。</p>
+<p>現在はAnthropic全体の研究方向を決める。経歴を追うと、脳科学とAIの接点は「脳をそっくり模倣する」ことより、複雑な系に計測の手段を作り、実験から規則性を探すことに見える。</p>
+<p class="cite">
+<a href="https://www.hertzfoundation.org/people/dario-amodei/">ハーツ財団の博士研究紹介</a>　·　<a href="https://arxiv.org/abs/1706.03741">人間の選好を使った深層強化学習の原著</a>　·　<a href="https://arxiv.org/abs/2001.08361">スケーリング則原著</a>　·　<a href="https://lexfridman.com/?p=6075">ダリオ本人の対談（1時間31分から）</a>
+</p>
+</div>
+</article>
+<article id="daniela" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/000c86f4aeb7d6ed39676616e25c923b231cc12c.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="ダニエラ・アモデイの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Daniela Amodei</h3>
+<p class="role">ダニエラ・アモデイ ／ President／取締役会議長</p>
+<h4>文学・政治・リスク管理から研究組織の経営へ</h4>
+<p>ダリオの妹。2009年、UCサンタクルーズ校で文学の学士号を取得し、政治学を副専攻した。国際開発と政府関係の仕事からキャリアを始めた。Stripeではリスク管理の現場を率い、決済サービスを広げながら、事故や不正にどう備えるかを扱った。</p>
+<p>OpenAIでは安全・政策担当VP。兄が研究を指揮する一方、研究成果をどう社会に出すかを組織の側から担った。7人の離脱を振り返ったスタンフォードの対談では、作った技術が最後にどんな影響を与えるか、という共通の関心を強調している。</p>
+<p>Anthropicでは経営陣を率い、研究・エンジニアリング・製品・営業・ガバナンスを横断する。安全上の懸念を製品の意思決定に反映するには、研究成果を組織の手順と責任に翻訳する人も必要になる。</p>
+<p class="cite">
+<a href="https://literature.ucsc.edu/news/">UCサンタクルーズ文学部</a>　·　<a href="https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated">ダニエラ本人のスタンフォード対談</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>
+</p>
+</div>
+</article>
+<article id="tom" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/4a8a37b94414bf4e13a831adc7ed4908bc33e5f2.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="トム・ブラウンの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Tom Brown</h3>
+<p class="role">トム・ブラウン ／ Chief Compute Officer</p>
+<h4>スタートアップの開発者からGPT-3論文の筆頭著者へ</h4>
+<p>MITで計算機科学の工学修士号を取得し、脳・認知科学への応用を学んだ。その後はグループで人を引き合わせるサービスGrouperなどのスタートアップに携わった。本人によると、Grouperの利用者だったStripeのGreg Brockmanと親しくなったことがOpenAIとの接点になった。</p>
+<p>入社前には、自分がAI研究チームに貢献できるか不安があり、半年ほど独学したと振り返る。OpenAIで人間の選好を取り入れた強化学習を研究し、後にGPT-3を実際に訓練するエンジニアリングを率いた。2020年の論文では筆頭著者。</p>
+<p>現在はClaudeの計算資源の確保、拡張、利用効率を担う。大規模な学習を安定して回し、研究者が何度も実験できるようにする仕事が、本人の経歴では論文と直接つながっている。</p>
+<p class="cite">
+<a href="https://www.businessinsider.com/anthropic-cofounder-tom-brown-career-advice-ai-2025-8">ブラウンが語った独学と転職</a>　·　<a href="https://arxiv.org/abs/1706.03741">人間の選好を使った深層強化学習の原著</a>　·　<a href="https://arxiv.org/abs/2005.14165">GPT-3原著と著者一覧</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>
+</p>
+</div>
+</article>
+<article id="jared" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/6f24e967bd015d6ab5764a71585f7d0b09f07e91.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="ジャレド・カプランの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Jared Kaplan</h3>
+<p class="role">ジャレド・カプラン ／ Chief Science Officer</p>
+<h4>理論物理の問い方を言語モデルに持ち込む</h4>
+<p>スタンフォード大学で数学・物理を学び、2009年にハーバード大学で物理学博士。理論物理に約15年を費やした。ジョンズ・ホプキンス大学での専門には、素粒子の散乱振幅、有効場の理論、宇宙論がある。</p>
+<p>2020年のスケーリング則論文の筆頭著者。モデルのパラメータ数、データ量、計算量を変えて言語予測の損失を測り、ある範囲でべき乗則に従うことを示した。訓練に巨額を投じる前に、小規模な実験から見通しを立てる手段になる。GPT-3とCodexの開発にも参加した。</p>
+<p>Anthropicの科学研究を統括し、ジョンズ・ホプキンス大学准教授も兼任。Constitutional AIでは、明示した行動原則でモデル自身に応答を批評・改稿させる方法などを研究した。</p>
+<p class="cite">
+<a href="https://physics-astronomy.jhu.edu/directory/jared-kaplan/">ジョンズ・ホプキンス大学の教員紹介</a>　·　<a href="https://arxiv.org/abs/2001.08361">スケーリング則原著</a>　·　<a href="https://arxiv.org/abs/2212.08073">Constitutional AI原著</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>
+</p>
+</div>
+</article>
+<article id="sam" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/99e69f466595bb64dc2704017695c5d9614ec957.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="サム・マキャンドリッシュの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Sam McCandlish</h3>
+<p class="role">サム・マキャンドリッシュ ／ Chief Architect</p>
+<h4>量子重力の研究から、学習実験を設計する側へ</h4>
+<p>ブランダイス大学で数学・物理を学び、スタンフォード大学で理論物理学博士。博士課程では量子重力、テンソルネットワーク、トモグラフィーを研究した。</p>
+<p>OpenAIで機械学習の規模と挙動を実験するチームを組織。2018年の筆頭著者論文では、一度に何例ずつ学習するのが効率的かを勾配のノイズから見積もった。2020年にはカプランらとスケーリング則を発表し、GPT-3にも参加。巨大なモデルを一度回す前に「小さく何を測ればよいか」を考えた仕事である。</p>
+<p>現在は事前学習、強化学習の基盤、実験の生産性を担当。Responsible Scaling Officerとして、モデルの能力が上がったときにどの安全対策を導入するかという方針の実施にも携わる。</p>
+<p class="cite">
+<a href="https://arxiv.org/abs/1812.06162">大規模バッチ学習の原著</a>　·　<a href="https://arxiv.org/abs/2001.08361">スケーリング則原著</a>　·　<a href="https://arxiv.org/abs/2005.14165">GPT-3原著と著者一覧</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>
+</p>
+</div>
+</article>
+<article id="chris" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/fcc30d635acba82820bde8e6c8153c360a99bc26.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="クリス・オラーの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Chris Olah</h3>
+<p class="role">クリス・オラー ／ Interpretability Research Lead</p>
+<h4>大学を離れ、公開した研究と図解からGoogle Brainへ</h4>
+<p>大学中退後、独立して機械学習を研究し、Google Brainのインターンから研究者になった。本人のロングインタビューには、正式な資格の代わりに、自分が考えたことを他人が読んで検討できる形にしてきた経緯がある。</p>
+<p>Google、続いてOpenAIでニューラルネット内部の解釈に取り組んだ。科学誌Distillを共同創設し、Circuitsの研究では、画像モデルの内部で複数の特徴検出器がどう組み合わさって働くかを、図と実験で示した。</p>
+<p>現在はClaudeの内部表現と計算の仕組みを調べる。本人は新しいAI企業が増えることには慎重で、独立後もしばらく安全研究に集中する非営利組織を支持した。研究テーマの継続と、会社を作る判断の間にあった迷いまで聞ける。</p>
+<p class="cite">
+<a href="https://80000hours.org/podcast/episodes/chris-olah-unconventional-career-path/">オラー本人が語る研究職への道</a>　·　<a href="https://distill.pub/2020/circuits/zoom-in/">DistillのCircuits研究</a>　·　<a href="https://www.youtube.com/watch?v=om2lIWXLLN4&amp;t=2158s">オラーの回想（35分58秒から）</a>　·　<a href="https://www.anthropic.com/company/leadership">Anthropic公式の人物紹介</a>
+</p>
+</div>
+</article>
+<article id="jack" class="person">
+<figure>
+<img loading="lazy" src="https://assets.claude.com/1e7cd7dfa697a7ad9101fccb8d321dbcb513daac.jpg?w=600&amp;q=78&amp;fm=webp&amp;fit=max" alt="ジャック・クラークの公式肖像">
+<figcaption>
+<a href="https://www.anthropic.com/company/leadership">写真：Anthropic</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Jack Clark</h3>
+<p class="role">ジャック・クラーク ／ Head of Public Benefit</p>
+<h4>研究を取材する記者から、AIの社会影響を測る側へ</h4>
+<p>The RegisterやBloombergで、スーパーコンピューター、半導体、ニューラルネットを取材した。論文を読み、技術者に質問し、異なるシステムを比較して説明することが、研究所との接点だった。</p>
+<p>2016年にOpenAIへ。政策責任者を務め、2017年版のAI Indexにも参加した。2020年にはGPT-3論文の共著者に名を連ねる。研究の進展を追うニュースレターImport AIも執筆している。</p>
+<p>現在はThe Anthropic Instituteを率い、AIの進歩、経済・社会への影響を調べる。傘下のSocietal Impactsチームは、利用データと人へのインタビューを使い、働き方や思考、人間関係の変化を研究する。技術政策と実証研究が同じ組織にある例だ。</p>
+<p class="cite">
+<a href="https://hai.stanford.edu/assets/files/ai-index-2017-annual-report.pdf">2017年版AI Index</a>　·　<a href="https://arxiv.org/abs/2005.14165">GPT-3原著と著者一覧</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>　·　<a href="https://www.anthropic.com/research/team/societal-impacts">Societal Impactsの研究領域</a>　·　<a href="https://www.anthropic.com/features/81k-interviews">約8.1万人のAIインタビュー</a>
+</p>
+</div>
+</article>
+</section>
+<section id="demis">
+<h2>デミス・ハサビスとGoogle</h2>
+<article class="person">
+<figure>
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Demis_Hassabis_Royal_Society.jpg" alt="2018年、英国王立協会で撮影されたデミス・ハサビス">
+<figcaption>
+<a href="https://pictures.royalsociety.org/image-rs-18301">Debbie Rowe / The Royal Society</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>
+</figcaption>
+</figure>
+<div>
+<h3 lang="en">Demis Hassabis</h3>
+<p class="role">DeepMind共同創業者 ／ Google DeepMind CEO</p>
+<h4>チェスで生まれた疑問を、ゲームと脳科学で追った</h4>
+<p>1976年ロンドン生まれ。4歳でチェスを始めた。本人は後年、手を考えているとき自分の頭では何が起きているのか、と考えたことが知能への関心につながったと語っている。17歳で経営シミュレーションゲーム『Theme Park』の開発に参加。ケンブリッジ大学で計算機科学を学び、ゲーム会社Elixir Studiosを創業した。自分のゲームを作るだけでなく、技術者を集め、資金を調達し、開発を率いる経験をここで積んだ。</p>
+<p>その後UCLに戻り、2009年に認知神経科学の博士号を取得。海馬に損傷のある患者に架空の情景を想像してもらい、ばらばらの要素を空間的に一貫した場面に組み立てることにも障害が生じると報告した。「知能」を、経験を覚える能力と、まだ起きていない状況を頭の中で作る能力の両面から調べた時期である。</p>
+<p class="cite">
+<a href="https://www.cam.ac.uk/stories/demis-hassabis-AI-Cambridge">ケンブリッジ大学の本人取材</a>　·　<a href="https://www.ucl.ac.uk/news/2023/dec/google-deepmind-co-founder-discusses-how-ai-can-benefit-humanity-ucl">UCLでの本人講演</a>　·　<a href="https://www.pas.va/content/dam/casinapioiv/pas/pdf-vari/cv_accademici/Demis-Hassabis-CV-2023.pdf">ハサビス本人のCV</a>
+</p>
+<h4>独立した英国企業がGoogleの研究部門になるまで</h4>
+<div class="chrono">
+<p>
+<b>2010年</b>　Shane Legg、Mustafa SuleymanとロンドンでDeepMindを共同創業。ゲームを実験環境にして、人間が手順をすべて指定しなくても経験から戦略を学ぶ研究を進めた。</p>
+<p>
+<b>2014年</b>　GoogleがDeepMindを買収した。ハサビスのCVでは、買収後も長く独立性を保って活動したと説明されている。Googleの社内には別にGoogle Brainという研究チームがあった。</p>
+<p>
+<b>2016年</b>　AlphaGoが囲碁棋士・李世乭との五番勝負で勝利。続いて取り組んだAlphaFoldは、アミノ酸配列からタンパク質の立体構造を予測する生命科学の問題だった。創薬への応用を担うIsomorphic Labsも創業した。</p>
+<p>
+<b>2023年4月</b>　GoogleがDeepMindとGoogle ResearchのBrainチームを統合。新組織Google DeepMindのCEOにハサビスが就任した。現在のGeminiにつながる研究・開発組織である。</p>
+<p>
+<b>2024年</b>　タンパク質構造予測への貢献でJohn Jumperとともにノーベル化学賞の半分を受賞。残る半分は、計算によるタンパク質設計に貢献したDavid Bakerに贈られた。</p>
+</div>
+<p class="cite">
+<a href="https://www.pas.va/content/dam/casinapioiv/pas/pdf-vari/cv_accademici/Demis-Hassabis-CV-2023.pdf">ハサビス本人のCV</a>　·　<a href="https://blog.google/innovation-and-ai/technology/ai/april-ai-update/">ピチャイとハサビスによる統合発表</a>　·　<a href="https://www.cam.ac.uk/stories/demis-hassabis-AI-Cambridge">ケンブリッジ大学の本人取材</a>　·　<a href="https://www.nobelprize.org/prizes/chemistry/2024/press-release/">ノーベル化学賞の授賞理由</a>
+</p>
+</div>
+</article>
+<h3>Googleには三つの立場がある</h3>
+<table class="rows">
+<thead>
+<tr>
+<th>相手</th>
+<th>どうつながっているか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepMind</td>
+<td>2014年に買収し、2023年に自社のBrainチームと統合。Googleの内部でモデルを研究・開発する組織。<p class="cite">
+<a href="https://blog.google/innovation-and-ai/technology/ai/april-ai-update/">ピチャイとハサビスによる統合発表</a>　·　<a href="https://www.pas.va/content/dam/casinapioiv/pas/pdf-vari/cv_accademici/Demis-Hassabis-CV-2023.pdf">ハサビス本人のCV</a>
+</p>
+</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Alphabet／Googleは外部の投資家で、Google CloudはTPU・GPUなど計算基盤の提供者。ClaudeとGeminiは利用者をめぐって競合する一方、Claudeを訓練する側と計算を提供する側では取引先にもなる。<p class="cite">
+<a href="https://www.ftc.gov/system/files/ftc_gov/pdf/p246201_aipartnerships6breport_redacted_0.pdf">米FTCの資本・クラウド提携調査</a>　·　<a href="https://www.googlecloudpresscorner.com/2023-02-03-Anthropic-Forges-Partnership-With-Google-Cloud-to-Help-Deliver-Reliable-and-Responsible-AI">Google CloudとAnthropicの提携発表</a>
+</p>
+</td>
+</tr>
+<tr>
+<td>OpenAIや創業者</td>
+<td>組織を越えた研究協力と人材の移動がある。2017年の人間の選好を使った強化学習論文では、後にAnthropicを作るTom Brown、Dario Amodeiと、DeepMind共同創業者Shane Leggが共著者。DarioとChris OlahはGoogle Brainでの研究も経験した。<p class="cite">
+<a href="https://arxiv.org/abs/1706.03741">人間の選好を使った深層強化学習の原著</a>　·　<a href="https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx">Anthropic公式略歴</a>　·　<a href="https://www.hertzfoundation.org/people/dario-amodei/">ハーツ財団の博士研究紹介</a>
+</p>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="openai">
+<h2>OpenAI創業の11人は、どこへ進んだか</h2>
+<p>2015年12月の公式発表で名が挙がった、共同議長2人、研究責任者1人、CTO1人、ほかの創業メンバー7人を収録した。2021年にAnthropicを作った7人とは別の名簿である。後年Anthropicに入った人もいる。</p>
+<p class="cite">
+<a href="https://openai.com/index/introducing-openai/">2015年のOpenAI創業発表</a>
+</p>
+<div class="essay">
+<h3>Ilya Sutskever</h3>
+<p>トロント大学でGeoffrey Hintonに師事し、画像認識に深層学習を広めたAlexNetを共同研究。Google BrainからOpenAIの初代研究責任者へ。現在は安全な超知能の研究所SSIを共同創業しCEOを務める。</p>
+<p class="cite">
+<a href="https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership">NVIDIA・SSI共同発表</a>
+</p>
+<h3>Sam Altman</h3>
+<p>Y Combinatorの社長を経て、共同議長としてOpenAIを設立。現在はOpenAI CEO。研究者・技術者を集め、研究を続ける資金と組織を作る側から参画した。</p>
+<p class="cite">
+<a href="https://time.com/article/2026/08/26/openai-sam-altman-interview/">本人取材</a>
+</p>
+<h3>Greg Brockman</h3>
+<p>StripeのCTOからOpenAIの初代CTOへ。研究者が実験できる技術組織を立ち上げ、現在は社長として製品・事業運営も担う。</p>
+<p class="cite">
+<a href="https://time.com/article/2026/08/26/openai-sam-altman-interview/">本人・会社取材</a>
+</p>
+<h3>Elon Musk</h3>
+<p>SpaceX・Teslaを率いる一方、OpenAIの初期資金提供者・共同議長を務めた。後に別のAI企業xAIを立ち上げ、2026年にSpaceXが買収。</p>
+<p class="cite">
+<a href="https://www.reuters.com/business/musks-spacex-merge-with-xai-combined-valuation-125-trillion-bloomberg-news-2026-02-02/">Reuters</a>
+</p>
+<h3>John Schulman</h3>
+<p>UCバークレーの博士課程修了直前に創業に参加。人間の評価からモデルの応答を改善するチームを率い、ChatGPTの開発につなげた。Anthropicを経てThinking Machines LabのChief Scientist。</p>
+<p class="cite">
+<a href="https://www.dwarkesh.com/p/john-beren-charlie">本人対談</a>
+</p>
+<h3>Andrej Karpathy</h3>
+<p>スタンフォード大学でFei-Fei Liに師事し、画像と言語の接点を研究。OpenAIを経てTeslaの画像認識チームを率い、OpenAIに復帰した時期には合成データにも従事。2026年5月にAnthropicへ。</p>
+<p class="cite">
+<a href="https://karpathy.ai/">本人の経歴</a>
+</p>
+<h3>Durk Kingma</h3>
+<p>アムステルダム大学で生成モデルの博士号。VAEと最適化手法Adamの共同考案者。OpenAIのアルゴリズムチーム、Google Brain／DeepMindを経て2024年からAnthropicで大規模機械学習を研究する。</p>
+<p class="cite">
+<a href="https://dpkingma.com/">本人の略歴と論文</a>
+</p>
+<h3>Wojciech Zaremba</h3>
+<p>OpenAIでロボティクスなどを手掛け、その後はモデルの安全性とアラインメントを研究。2026年にOpenAI FoundationのHead of AI Resilienceに就任。</p>
+<p class="cite">
+<a href="https://openai.com/index/update-on-the-openai-foundation/">OpenAI Foundationの発表</a>
+</p>
+<h3>Vicki Cheung</h3>
+<p>OpenAI初期の研究インフラを担当。Lyftを経て機械学習の運用を支援するGantryを共同創業した。現在は数学の推論と検証に取り組むHarmonicのVP of Engineering。</p>
+<p class="cite">
+<a href="https://www.harmonic.fun/careers/">Harmonicのチーム紹介</a>
+</p>
+<h3>Pamela Vagata</h3>
+<p>Microsoft、Facebookで技術職を経験して創業に参加。StripeでAIの技術リーダーを務めた後、VCのPebblebedを共同創業。現在はManaging Partnerとして技術系の創業者に投資する。</p>
+<p class="cite">
+<a href="https://pebblebed.com/team/pamela-vagata">Pebblebed公式略歴</a>
+</p>
+<h3>Trevor Blackwell</h3>
+<p>ロボットを開発し、Y Combinatorのパートナーを務めた。遠隔操作や二足歩行のロボットを手がけ、現在はVisibotでロボットのプログラミング手法を開発している。</p>
+<p class="cite">
+<a href="https://www.trevorblackwell.com/about">本人の略歴</a>
+</p>
+</div>
+</section>
+<section id="career" class="essay">
+<h2>研究者になる道、研究者と働く道</h2>
+<p>この経歴から読み取れるのは職業名の幅だけではない。研究所に持ち込んだものが、論文を書く力、実験を動かす力、社会で起きた変化を測る力、それを踏まえて組織で判断する力に分かれている。以下は創業者の採用基準ではなく、経歴を自分の仕事に引き寄せるための読み方である。</p>
+<h3>人間とAIを測る研究者</h3>
+<p>クラークのチームは、AIが人間に与える影響をインタビューと利用データで測る。約8.1万人の調査対象はClaudeの利用者で、一般人口の無作為標本ではない。社会調査の経験を生かすなら、誰を募集したか、何を質問したか、回答をどう符号化したかを点検できる。AIインタビュアーと人間の聞き手で、得られる情報量や回答分布がどう違うかも研究課題になる。</p>
+<p class="cite">
+<a href="https://www.anthropic.com/research/team/societal-impacts">Societal Impactsの研究領域</a>　·　<a href="https://www.anthropic.com/features/81k-interviews">約8.1万人のAIインタビュー</a>
+</p>
+<h3>実験を組み立てる研究エンジニア・評価担当</h3>
+<p>ブラウンとマキャンドリッシュの共通点は、仮説を再現可能な実験にしたこと。例えば消費者デジタルツインなら、同一人物について「属性のみ」「属性＋インタビュー」の二条件で、学習に使っていない設問を予測する。実在の本人の再回答も取れば、モデルの誤差と人の回答の揺れを比較できる。データの分離、評価コード、失敗例まで残すと、研究者と一緒に次の実験を設計できる成果物になる。</p>
+<p class="cite">
+<a href="https://arxiv.org/abs/1812.06162">大規模バッチ学習の原著</a>　·　<a href="https://arxiv.org/abs/2005.14165">GPT-3原著と著者一覧</a>
+</p>
+<h3>研究に近いプロダクト・政策・運営の仕事</h3>
+<p>ダニエラのように、リスクの兆候をどこで拾い、誰が公開を判断するかを設計する仕事もある。市場調査やPdMの経験なら、顧客の一言を検証可能な仮説に変え、モデルをどんな条件で提供できるかを技術チームと決める役割につながる。求人を見るときは、肩書と併せて「モデル評価の設計に関わるか」「研究者と実験結果を解釈するか」「結果をモデルや製品にどう戻すか」を読むと、希望する仕事との距離を判断しやすい。</p>
+<p class="cite">
+<a href="https://www.gsb.stanford.edu/insights/daniela-amodei-says-curiosity-underrated">ダニエラ本人のスタンフォード対談</a>　·　<a href="https://www.anthropic.com/research/team/societal-impacts">Societal Impactsの研究領域</a>　·　<a href="https://www.anthropic.com/careers/jobs">Anthropicの職種一覧</a>
+</p>
+</section>
+</main>
+<footer>
+<a href="./#works">TomoLabの作品一覧へ</a>　·　<a href="https://github.com/tomo-carrer-lab/tomo-carrer-lab.github.io/blob/main/ai-lab-founders.html">このページのGitHubソース</a>
+</footer>
+</body>
+</html>
