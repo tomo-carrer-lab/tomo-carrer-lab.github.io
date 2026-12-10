@@ -208,3 +208,18 @@ el('plan').onsubmit=e=>{e.preventDefault();if(el('finish').value<=el('start').va
  selected=today>=data.start&&today<=data.finish?today:data.start;month=selected.slice(0,7);el('dialog').close();save('計画を更新しました。')};
 render();
 </script></html>
+
+<script>
+function importMeasurement(){
+ const params=new URLSearchParams(location.hash.slice(1));
+ if(!params.has('record'))return;
+ const date=params.get('record'),w=Number(params.get('kg')),pct=Number(params.get('pct'));
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(+utc(date))||iso(utc(date))!==date||date>localDay()||!(w>0&&w<=999&&pct>0&&pct<=99.9))return;
+ choose(date);
+ if(data.logs[date]!==undefined&&(data.logs[date]!==w||data.fatPercent?.[date]!==pct)&&!confirm(fmt(date)+' の既存記録を更新しますか？'))return;
+ el('actual').value=w;el('fatUnit').value='percent';setFatLimit();el('bodyFat').value=pct;
+ el('entry').requestSubmit();
+ if(el('msg').textContent.includes('保存しました'))history.replaceState(null,'',location.pathname+location.search);
+}
+window.addEventListener('hashchange',importMeasurement);importMeasurement();
+</script>
