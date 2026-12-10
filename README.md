@@ -10,3 +10,5 @@
 - [日米のAI求人マップ](https://tomo-carrer-lab.github.io/ai-career-map/)
 - [統計ノート](https://tomo-carrer-lab.github.io/toukei-note/)
 - [OMSCS 科目マップ](https://tomo-carrer-lab.github.io/omscs-curriculum-map/)
+
+- [体重航路｜ダイエット・減量カレンダー](https://tomo-carrer-lab.github.io/weight-route.html)
