@@ -4,7 +4,7 @@
 
 ## 公開中の作品
 
-- [世界遺産手帖](https://tomo-carrer-lab.github.io/heritage.html)
+- [世界遺産手帖](https://tomo-carrer-lab.github.io/world-heritage-japan/) · [日本の世界遺産を写真で見る](https://tomo-carrer-lab.github.io/world-heritage-japan/#japan) · [ソース](https://github.com/tomo-carrer-lab/world-heritage-japan)
 - [Gold Atlas｜ゴールド価格分析](https://tomo-carrer-lab.github.io/gold-atlas/) · [ソース](https://github.com/tomo-carrer-lab/gold-atlas)
 - [疑問から読む学術論文](https://tomo-carrer-lab.github.io/reading-notes.html)
 - [まかない日和](https://tomo-carrer-lab.github.io/makanai-biyori/) · [みんなの食卓](https://tomo-carrer-lab.github.io/makanai-biyori/#community)

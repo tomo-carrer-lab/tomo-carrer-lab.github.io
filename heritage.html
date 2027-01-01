@@ -2,91 +2,11 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fffef9">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="日本の世界遺産27件を地図で探して、訪れたお寺や風景をひとつずつ記録。旅を重ねるごとに日本地図が色づきます。">
 <title>世界遺産手帖｜日本の世界遺産を巡る</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%23be452e'/%3E%3Cpath fill='none' stroke='white' stroke-width='3' d='M5 10Q24 15 43 10M8 20h32M15 13l-3 25m21-25 3 25M24 12v8'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="heritage.css">
-<script defer src="heritage-geo.js"></script>
-<script defer src="heritage-data.js"></script>
-<script defer src="heritage.js"></script>
+<link rel="canonical" href="https://tomo-carrer-lab.github.io/world-heritage-japan/">
+<script>location.replace('/world-heritage-japan/'+location.search+location.hash)</script>
 </head>
-<body>
-<header id="top">
- <button class="brand" data-go="map" aria-label="世界遺産手帖の地図に戻る">
-  <svg viewBox="0 0 46 46" width="42" height="42" aria-hidden="true">
-   <path d="M5 2Q24 .5 40 2Q44 3 44 7L44 39Q44 44 39 44H7Q2 44 2 39V8Q2 3 5 2" fill="#c94c32"/>
-   <g fill="#fffdf6"><circle cx="23" cy="14.7" r="6.5"/><path d="M5 12Q23 18 41 12L39 16Q23 21 7 16ZM8 21Q23 23 38 21V24Q23 26 8 24ZM13 16H17L15.5 36H11ZM29 16H33L35 36H30.5ZM7 35H39V37H7Z"/></g>
-   <path d="M7 13Q23 18 39 13" stroke="#c94c32" fill="none" stroke-width="1.3"/>
-  </svg>
-  <span>世界遺産手帖</span>
- </button>
- <nav aria-label="メインメニュー">
-  <button data-go="map" aria-current="page"><i data-icon="map"></i>日本地図</button>
-  <button data-go="catalog"><i data-icon="book"></i>遺産一覧</button>
-  <button data-go="journal"><i data-icon="stamp"></i>旅の記録</button>
- </nav>
- <div class="tools">
-  <button class="iconbtn" data-action="search" aria-label="都道府県・世界遺産を検索" title="検索"><i data-icon="search"></i></button>
-  <button class="iconbtn" data-action="settings" aria-label="設定とデータ管理" title="設定とデータ管理"><i data-icon="settings"></i></button>
- </div>
-</header>
-<div id="storageNotice" role="alert" hidden></div>
-<main>
- <section id="map" aria-label="日本地図">
-  <div class="atlas">
-   <div id="sea">
-    <svg width="100%" height="100%" aria-label="都道府県を選ぶ" id="atlasSvg" viewBox="0 0 930 800" xmlns="http://www.w3.org/2000/svg">
-     <defs>
-      <g id="mist" fill="none" stroke-linecap="round" stroke="currentColor">
-       <path d="M30 0h95M0 10h110m18 0h24M38 20h102m-62 10h90" stroke-width="6"/>
-       <path d="M44 5h61M64 15h36m22 0h15m-42 10h16" stroke-width="7"/>
-      </g>
-      <g id="seaBird" stroke="#598c8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 0Q7 -1 12 5Q15 -2 25 -4"/></g>
-      <g id="boat">
-       <g fill="none" stroke="#517374" stroke-width="1.6"><path d="M23 46V1M13 46 23 4M23 3l24 43"/></g>
-       <path fill="#fffef2" d="M20 8v34H3Q14 28 20 8M26 8q2 19 0 34h21Q40 24 26 8"/>
-       <path fill="#bd4b33" d="M23 0l-12 3 12 2z"/>
-       <path fill="#628787" d="M0 45q21 4 55-1l-9 7H8z"/>
-       <path stroke="#79a4a6" stroke-width="1.3" d="M-7 52h69M5 56h27m4 0h11m-34 4h16"/>
-      </g>
-      <g id="north"><circle r="23" fill="none" stroke="currentColor" stroke-width="1"/><circle r="20" fill="none" stroke="currentColor" stroke-width=".6"/><path d="M-31 0L0 -4 31 0 0 4Z M0 -31L5 0 0 31-5 0Z" fill="currentColor"/><path d="M0 -31V0H5ZM-5 0H0V31Z" fill="#f5f7f3"/><text y="-36" fill="currentColor" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="17">N</text></g>
-     </defs>
-     <g aria-hidden="true" class="scenery">
-      <g color="#fffef5" opacity=".72"><use href="#mist" transform="translate(381 132) scale(.83)"/><use href="#mist" transform="translate(740 391) scale(.75)"/><use href="#mist" transform="translate(268 692) scale(.84)"/><use href="#mist" transform="translate(227 405) scale(.6)"/></g>
-      <use href="#north" x="839" y="677" color="#6c999b" opacity=".85"/>
-      <use href="#boat" transform="translate(655 555) scale(.83)"/>
-      <g opacity=".72"><use href="#seaBird" transform="translate(382 215) rotate(8)"/><use href="#seaBird" transform="translate(411 196) scale(.75)"/><use href="#seaBird" transform="translate(430 217) scale(.55)"/><use href="#seaBird" transform="translate(730 527) scale(.72)"/><use href="#seaBird" transform="translate(754 517) scale(.55)"/></g>
-      <path d="M312 241V314L164 449H44" stroke="#8badac" stroke-width="1.4" stroke-dasharray="6 6" fill="none"/>
-     </g>
-     <g id="shore" aria-hidden="true"></g>
-     <g id="land"></g>
-     <g id="labels" aria-hidden="true"></g>
-     <g id="marker" aria-hidden="true"></g>
-    </svg>
-    <span id="mapTip" hidden></span>
-   </div>
-   <div id="progress"></div>
-   <div class="mapButtons">
-    <button id="zoomIn" class="iconbtn" aria-label="地図を拡大" title="拡大"><i data-icon="plus"></i></button>
-    <button id="zoomOut" class="iconbtn" aria-label="地図を縮小" title="縮小"><i data-icon="minus"></i></button>
-    <button id="zoomFit" class="iconbtn" aria-label="全国を表示" title="全国を表示"><i data-icon="fit"></i></button>
-   </div>
-   <div class="legend">
-    <span><b></b>訪問済み</span><span><b></b>未訪問</span><span><b></b>登録なし</span>
-   </div>
-   <button class="prefPick" data-action="pref" title="都道府県を選ぶ"><i data-icon="list"></i><span>都道府県</span></button>
-  </div>
-  <section id="prefPanel" aria-label="選んだ都道府県の世界遺産" tabindex="-1"></section>
- </section>
- <section id="catalog" class="sheet" aria-labelledby="catalogTitle" hidden></section>
- <section id="journal" class="sheet" aria-labelledby="journalTitle" hidden></section>
-</main>
-<dialog id="modal" aria-labelledby="modalTitle"></dialog>
-<div id="toast" role="status" aria-live="polite" hidden></div>
-<input type="file" id="dataFile" accept=".json,application/json" hidden>
-<noscript>地図と記録機能を使うにはブラウザのJavaScriptを有効にしてください。</noscript>
-</body>
+<body><p><a href="/world-heritage-japan/">世界遺産手帖を開く</a></p></body>
 </html>
